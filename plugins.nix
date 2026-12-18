@@ -130,8 +130,8 @@
   abele = {
     owner = "dudaanton";
     repo = "abele-obsidian-plugin";
-    version = "2.17.18";
-    hash = "sha256-OUdCBMD//62io4VLiioF3MQNYVhdTHiyF7XbNF1S6z4=";
+    version = "2.17.20";
+    hash = "sha256-QBCHLtfwvAdWz6WDfBFsp3kbGzWyPJd/5MTW8Xh4JWM=";
   };
   about-blank = {
     owner = "Ai-Jani";
@@ -154,8 +154,8 @@
   abyss-tasks = {
     owner = "flowing-abyss";
     repo = "obsidian-abyss-tasks";
-    version = "2.4.4";
-    hash = "sha256-I1zVQY5GPQDjQ3iJZwf+uQkDPOKSxasg/wHhqK11faI=";
+    version = "2.5.2";
+    hash = "sha256-98QKNR+e1AqLNTAqinRY/sX3/99MVgiPdndIPkYIkDk=";
   };
   academic-export = {
     owner = "christinate";
@@ -310,8 +310,8 @@
   achmage-slides-ultra = {
     owner = "laguna821";
     repo = "achmage-slides-ultra";
-    version = "5.1.0";
-    hash = "sha256-1LjHFBo1RhZk1tNm/SLNDhJuDDs8vE4ApPq5GLBdzcM=";
+    version = "5.2.1";
+    hash = "sha256-CZ4lpUezACfMC4MdzTTu0eyxQZxiTEkZYm1mYKtrnPw=";
   };
   acloudofdream-dynamic-properties = {
     owner = "acloudofdream";
@@ -655,12 +655,6 @@
     version = "1.0.10";
     hash = "sha256-qSgljaVVfOoGCX1khHdR8RAVYwTC88pmok5iXAaAnyE=";
   };
-  advanced-multi-column = {
-    owner = "amatya-aditya";
-    repo = "advanced-multi-column";
-    version = "2.6.4";
-    hash = "sha256-8Xhhdjku0jL0ggA0WNIoQkL8ScYYNDKlwzyAM/Hs1wY=";
-  };
   advanced-new-tab = {
     owner = "everydaymind";
     repo = "obsidian-advanced-new-tab";
@@ -856,8 +850,8 @@
   agent-deck = {
     owner = "matsurimw";
     repo = "obsidian-agent-deck";
-    version = "1.26.8";
-    hash = "sha256-B19VzH//e5jph3spZdgKjpOj0N0d+MI0ojAAlXNM/zU=";
+    version = "1.26.9";
+    hash = "sha256-GmAh56rukvx/TkZa45Lq4qd3Z+oPgKL+9cl9J0Bm3Dk=";
   };
   agent-file-pane = {
     owner = "philphilphil";
@@ -888,12 +882,6 @@
     repo = "obsidian-agent-llms";
     version = "1.0.1";
     hash = "sha256-wxp62jV24pKGSJftEh9Jm39Zlr5h2MWk/uTqGrhSPbE=";
-  };
-  agent-marks = {
-    owner = "leoguolabs";
-    repo = "obsidian-agent-marks";
-    version = "1.2.1";
-    hash = "sha256-dB9XyPng8wsuTxdxSYrSIntDHLTSIFlxt7zxAgOM2eo=";
   };
   agent-mcp = {
     owner = "rospaans";
@@ -1198,8 +1186,8 @@
   ai-chatbridge = {
     owner = "sundowna";
     repo = "obsidian-ai-chatbridge";
-    version = "0.65.6";
-    hash = "sha256-g0ZIu08nN2pY8ELBVCJOgqBk7/xT6jS2Y5l61v7E1l8=";
+    version = "0.65.8";
+    hash = "sha256-3bEQtENHfeMh8ymX9oiWoMQVAldtK20zH8lsypKfmrU=";
   };
   ai-checker-humanizer = {
     owner = "supertj";
@@ -1360,8 +1348,8 @@
   ai-linzi = {
     owner = "alinawang321";
     repo = "ai-linzi-obsidian";
-    version = "0.7.127";
-    hash = "sha256-4E+symVa5Izcw43QMS8wf6DQ3t3qCHNZTWx+SQvCnv8=";
+    version = "0.7.129";
+    hash = "sha256-pWF7e3aWAmQEP7v/gUygJ20dVSKTKciPMZhvKS7RNK4=";
   };
   ai-llm-search = {
     owner = "darkrabbits";
@@ -1450,8 +1438,8 @@
   ai-reading = {
     owner = "xiaoyi-wei";
     repo = "ai-reading";
-    version = "0.6.0";
-    hash = "sha256-vgH91Dax85Zfq40cH7bdLKOcVePGQMGI+KxWu28AYxw=";
+    version = "0.7.0";
+    hash = "sha256-De131yEvd9xckZsXeSMLAN76GvJYhTUZzfGko070POw=";
   };
   ai-reading-companion = {
     owner = "antsally9-dev";
@@ -1774,8 +1762,8 @@
   airlock = {
     owner = "hugoh";
     repo = "obsidian-airlock";
-    version = "0.1.1";
-    hash = "sha256-4n4czBMmNnrdQgaGG+/wju6UwVqJgqdsuNeCoUOirGs=";
+    version = "0.4.0";
+    hash = "sha256-zAISzA5OuUTYgRgRMfV12ZL7ID1KJfXxVhs9IfDQDKs=";
   };
   airtable-tabula = {
     owner = "mehulg";
@@ -2008,8 +1996,8 @@
   alt2obsidian = {
     owner = "biqnt";
     repo = "alt2obsidian";
-    version = "2.1.1";
-    hash = "sha256-+zsGREsUZUEZBJNSv0r6iDqZFJs098CCJj+Zy6eai3U=";
+    version = "2.1.2";
+    hash = "sha256-jrkrN7jyB6/9rVgewWihTgtaQFSnV/58glFagLbEs54=";
   };
   alternative-explorer = {
     owner = "sunwookwak-polisci";
@@ -2076,6 +2064,18 @@
     repo = "Amoeba";
     version = "1.2.0";
     hash = "sha256-F3n7s9iUKleWoRDEnqZRLO54Qe96lGhJMjQUfvslpM0=";
+  };
+  amos-extension-manager = {
+    owner = "huangchen-byte";
+    repo = "obsidian-amos-plugin-management";
+    version = "1.0.3";
+    hash = "sha256-Cvb1qso1Q+cqkw58qk1e1UsNfMuKwh+/VhTDqRQeJmw=";
+  };
+  amos-git-sync = {
+    owner = "huangchen-byte";
+    repo = "obsidian-amos-git-sync";
+    version = "1.0.3";
+    hash = "sha256-ZX9HL+SbSxtSsOhio3qmrfg1Gtt68zvwIbN3DY4mQr4=";
   };
   ampliflow-page = {
     owner = "AmpliFlow";
@@ -2482,8 +2482,8 @@
   antigravity-gemini-chat = {
     owner = "17mattee";
     repo = "obsidian-antigravity-chat";
-    version = "1.1.1";
-    hash = "sha256-vM8ym8Um7Q9aZ83RktA+VvuSvLkdWf2faiK/JQO0VOU=";
+    version = "1.2.9";
+    hash = "sha256-9/Lwd6BS5K0paGwPLoyLvoyxyuPDU5mZK1FE1+RHwdU=";
   };
   antinomia = {
     owner = "demartinogiuseppe";
@@ -2566,8 +2566,8 @@
   anysource-sideloader = {
     owner = "johannes-kaindl";
     repo = "anysource-sideloader";
-    version = "0.13.0";
-    hash = "sha256-pAT6r+veUXsNNLopPOAOCbKmwQMEhtoSHafZaxDBv2Y=";
+    version = "0.14.0";
+    hash = "sha256-lZwakWdGEcQ/CWdDV7gaUR2qUxgHgeB99/ZzAhbopMk=";
   };
   anything-as-md = {
     owner = "sec-ml";
@@ -2704,8 +2704,8 @@
   apple-timer = {
     owner = "kuranado2";
     repo = "obsidian-apple-timer";
-    version = "1.10.0";
-    hash = "sha256-lJLjtu5XaJSjua0u6p680w7y1j8y+e42dF2ZvndFaOg=";
+    version = "1.13.0";
+    hash = "sha256-rKDT+qFMLVdBuS2xbOCgB42EwiLkuSwuHo3cG5VWZPQ=";
   };
   apple-tts = {
     owner = "ajsscott";
@@ -2772,24 +2772,6 @@
     repo = "arcade";
     version = "0.1.3";
     hash = "sha256-dB6mUTOtTMXritgOjj/jBUohrxFJab6RkvJsjHSnOto=";
-  };
-  arcadia-connect = {
-    owner = "arcadia-studio";
-    repo = "obsidian-arcadia-connect";
-    version = "1.2.13";
-    hash = "sha256-vXYlC/zkNFz/QWGaXRKKM74qTmywSrryiQqKk0OkgJM=";
-  };
-  arcadia-hub = {
-    owner = "arcadia-studio";
-    repo = "obsidian-arcadia-hub";
-    version = "1.0.7";
-    hash = "sha256-de37W6jDRPpW1FdYSQIgbdZIdn1Dgi0qhJdudc2CvuM=";
-  };
-  arcadia-toolbar = {
-    owner = "arcadia-studio";
-    repo = "obsidian-arcadia-toolbar";
-    version = "3.0.9";
-    hash = "sha256-t7Z4hhdJORU49/uXKjuEhQWNYl1prEKJC0+XQzzH8Qw=";
   };
   arcalink-sync = {
     owner = "dnsankin";
@@ -3277,6 +3259,12 @@
     version = "1.0.4";
     hash = "sha256-AZVgSbW+M8ICTHsccR9JkZCvbhTMW3SzWj3pxp4gy6o=";
   };
+  atlasweave = {
+    owner = "astreos108";
+    repo = "atlas-weave";
+    version = "0.13.0";
+    hash = "sha256-Uko7nt8N2lhedS+IiF+Wasqs5f1nqrzzGtOelffMhe4=";
+  };
   atline-ai = {
     owner = "ergesmema";
     repo = "obsidian-atline-ai";
@@ -3352,8 +3340,14 @@
   atrium = {
     owner = "sebshq";
     repo = "obsidian-atrium";
-    version = "0.29.0";
-    hash = "sha256-OIs29/IGTajkozGwZJMOOIF5tdysgGSP0ttD0+CTcBU=";
+    version = "0.30.0";
+    hash = "sha256-ObFztsZSo4JBMVZ7X+KDyET+yA+7kMAwz9S2OTsXo+s=";
+  };
+  atrium-studio = {
+    owner = "chiwai-00";
+    repo = "atrium-studio";
+    version = "1.0.2";
+    hash = "sha256-5icortrxMXc/QA6AB8hOtX7wrJh6IYXmhaMOHJVdo4I=";
   };
   att-meta-map = {
     owner = "heptazero";
@@ -3682,8 +3676,8 @@
   authority = {
     owner = "whoisyonaa";
     repo = "authority";
-    version = "1.1.1";
-    hash = "sha256-H864oSuEDK6JrsmLVt69/ifHVmvkslV6JmsdkETiE/A=";
+    version = "1.1.2";
+    hash = "sha256-9+jM40qmcynTFvOVS6jr7LnKV9QglMoliPEUan2E7dM=";
   };
   authors-toolbox = {
     owner = "danielroa98";
@@ -4258,8 +4252,8 @@
   automatic-installation-of-plugins = {
     owner = "skilletron";
     repo = "obsidian-automatic-installation-of-plugins";
-    version = "1.2.4";
-    hash = "sha256-VcxpNVscZUOYa5b1d8qSEi7X84/GbhlTn2pAjCqy9EY=";
+    version = "1.2.5";
+    hash = "sha256-HLwDqpyKenx3RgoDcHaYOfFq8OeDqxwt11+cApEo+k0=";
   };
   automatic-linker = {
     owner = "kdnk";
@@ -4338,6 +4332,12 @@
     repo = "obsidian-autoplans";
     version = "0.1.4";
     hash = "sha256-HzblRKKhV+/CInMCrRvqsD2oRei4MweLxlJjGuIl0wc=";
+  };
+  autoplay-and-loop = {
+    owner = "wapply";
+    repo = "obsidian-autoplay-and-loop";
+    version = "1.0.4";
+    hash = "sha256-dP3KCKbiZB+oIrkEk5vUTjv6ehr3S7/BX7MUlA0fduA=";
   };
   autosave-control = {
     owner = "mihasm";
@@ -4594,8 +4594,8 @@
   baidu-netdisk-sync = {
     owner = "owl234";
     repo = "obsidian-baidu-netdisk-sync";
-    version = "1.2.1";
-    hash = "sha256-629vRoYHh0skRkFv/lDyK0iUdXBIU49HTz7g8H6YdLw=";
+    version = "1.2.2";
+    hash = "sha256-b428rWs00NJX9Qhimq3iAx+05WAE2j1znJoA41VJyaE=";
   };
   baidu-netdisk-sync-plus = {
     owner = "351jklbhjk";
@@ -4648,8 +4648,8 @@
   bamboo-immortals = {
     owner = "miaoziguan";
     repo = "obsidian-bamboo-immortals";
-    version = "3.36.33";
-    hash = "sha256-N/fP7AJ1jOlvTQGmrOWJbjMmEgxYGpcCAZ/aBSuG5PI=";
+    version = "3.36.34";
+    hash = "sha256-6z3mcbdJzcWwG5fIEHxGWtWnymxB2sBohWDph+ubDGI=";
   };
   bamboo-walking = {
     owner = "miaoziguan";
@@ -4746,12 +4746,6 @@
     repo = "obsidian-base-backlinks-viewer";
     version = "1.0.0";
     hash = "sha256-Mv4rIavQG0mrltE6xfQpQmVjUidxI/nZe8lPromnIos=";
-  };
-  base-board = {
-    owner = "mderazon";
-    repo = "obsidian-base-board";
-    version = "2.6.1";
-    hash = "sha256-Jq1IHkPzdDJMojZ365RCgr955xGOl+lAnmjJhXeUCAE=";
   };
   base-form = {
     owner = "tylercarrol";
@@ -4930,8 +4924,8 @@
   bases-kanban-toolbox = {
     owner = "prof18";
     repo = "bases-kanban-toolbox";
-    version = "1.0.0";
-    hash = "sha256-fDz5cDb/UtIPiHdtXjcuKXX1tEsKhmZXpj25kbObyO8=";
+    version = "1.0.2";
+    hash = "sha256-ZCHjkZ+3n9z9/aF48p+QvcsbUZfoRYE5Fbn1liF3OJQ=";
   };
   bases-kanban-view-ttvl = {
     owner = "totocaster";
@@ -5128,8 +5122,8 @@
   basic-ai-tool-for-writers = {
     owner = "alandarfin";
     repo = "Basic-AI-Tools-For-Writers";
-    version = "17.2.0";
-    hash = "sha256-W9iMy0d2qKssahoba9RQoTdsm/L6eCbCvHAMMIU3Mmc=";
+    version = "17.5.0";
+    hash = "sha256-6hfTIfN6QRman8vpSlRpGzNKYtthI5Lf/+Bn/iKT4w8=";
   };
   basic-columns = {
     owner = "ibehren1";
@@ -5260,8 +5254,8 @@
   beautify = {
     owner = "jiangyugang";
     repo = "obsidian-beautify";
-    version = "1.0.6";
-    hash = "sha256-iEjs6LNAVY0MPBzVCe5h3/3xvxHswiTTGw2a80uio6Q=";
+    version = "1.0.7";
+    hash = "sha256-MAK1MSTJybrpNXLsFv02luD6b0W2w84DCc9pDDg+8i4=";
   };
   beautitab = {
     owner = "andrewmcgivery";
@@ -5302,8 +5296,8 @@
   before-the-ink-dries = {
     owner = "taigakoizumi";
     repo = "before-the-ink-dries";
-    version = "1.0.1";
-    hash = "sha256-3zA3H2oqt3jrhNUZHc4i9zSNjKPtGpkdO6iW6Ehv+zw=";
+    version = "1.0.3";
+    hash = "sha256-WOga2yROUW9lZS+960yQyxJUhfpuZ3LdYZISAyJX5YA=";
   };
   belki = {
     owner = "aribuga";
@@ -5571,6 +5565,12 @@
     version = "1.1.2";
     hash = "sha256-OTcbsJ8ZMPy/JJ3NNQNfaqVUBikL3JJkcVq+nZWRTyA=";
   };
+  better-local-graph = {
+    owner = "kapela2017";
+    repo = "Better-Local-Graph";
+    version = "3.2.4";
+    hash = "sha256-Xcg20tVcKHuu3jOtEWITautRNcDdWNe01nub2Cs2K/0=";
+  };
   better-markdown-links = {
     owner = "mnaoumov";
     repo = "obsidian-advanced-link-format";
@@ -5679,6 +5679,12 @@
     version = "0.3.0";
     hash = "sha256-MHX7U2kg+bIoZ4D1pNUCw71H/v97M3ilHDXNl7yf5/Y=";
   };
+  better-soundboard = {
+    owner = "jorouquette";
+    repo = "obsidian-better-soundboard";
+    version = "2.1.1";
+    hash = "sha256-S5CfBEZhRQY/eZn706cUbZWdey/VZXInJfCypjxXN64=";
+  };
   better-tables = {
     owner = "yaye-work";
     repo = "obsidian-better-tables";
@@ -5724,8 +5730,8 @@
   bevia-navigator = {
     owner = "neuroverseos";
     repo = "bevia-navigator";
-    version = "0.8.46";
-    hash = "sha256-m3PTXYzMs4Qj9rtNse6uATLQ6dfp9il8SdJ/J9sSbxg=";
+    version = "0.8.48";
+    hash = "sha256-2EjkRSDSMyaXsSsQMyJRfHGLZ04RwXjAQc3GzwpFqIM=";
   };
   beyond-code-tab = {
     owner = "volmodaoist";
@@ -5826,8 +5832,8 @@
   bible-verse = {
     owner = "kilrkrow";
     repo = "obsidian-bible-verse";
-    version = "1.13.0";
-    hash = "sha256-r6eaUpPS5eNJ0aHoNGHnOKLeEiXKtjSbt+7q2UW/GD4=";
+    version = "1.13.1";
+    hash = "sha256-1zb/uEXwEAI3pCGT3fiEj5HlYFA9Sc+vI1q7YrjTRwg=";
   };
   bible-verse-tips = {
     owner = "joelwongjy";
@@ -5898,8 +5904,8 @@
   bigorneau = {
     owner = "bigorneau15652";
     repo = "bigorneau";
-    version = "0.40.9";
-    hash = "sha256-u45Mus4DPwZfbYNFLPR8iE7hCxPXMtbena9cBOk7hMY=";
+    version = "0.42.0";
+    hash = "sha256-kLLmaNvT15JOr1oO1k19+DpYOfBAkhVlDwj/N8hhCxs=";
   };
   bili-card = {
     owner = "dao1023";
@@ -6288,8 +6294,8 @@
   boardmd = {
     owner = "ericfisherdev";
     repo = "boardmd";
-    version = "0.1.2";
-    hash = "sha256-AJhqav6kixe2YJT0Kn7LY7x4In71tX7te34ysI08OnE=";
+    version = "0.1.4";
+    hash = "sha256-Ski32PvEv1red7PoiXRADlJ1Ro2mhDOgDEknrfTr74A=";
   };
   boardwalk = {
     owner = "zeiosmb";
@@ -6366,8 +6372,8 @@
   book-exporter = {
     owner = "dsebastien";
     repo = "obsidian-book-exporter";
-    version = "1.1.2";
-    hash = "sha256-XewBVsQ0vbi2u6jx22LbkicxmQwaEGiGuZcwgmFFn88=";
+    version = "1.2.0";
+    hash = "sha256-rXawOYAyQJBFqxo8dzv0+QqhJwRVaNTYw8kytDMv/eI=";
   };
   book-highlights-importer = {
     owner = "zhenya-yadlovskij";
@@ -6438,8 +6444,8 @@
   book-studio = {
     owner = "perezamadorluisenrique-gif";
     repo = "book-studio";
-    version = "0.6.0";
-    hash = "sha256-pERPTCEmLbZqXnZxgdoXQ6Dho41mZ3rR3O9hM55F4AE=";
+    version = "0.7.0";
+    hash = "sha256-pHTzhkB9ItVr7Cvx5pmU18Kyt40eGV2dKrDI2Q9eWwg=";
   };
   book-tracker = {
     owner = "wesswart77";
@@ -6510,8 +6516,8 @@
   bookmarks-caller = {
     owner = "namikaze-40p";
     repo = "obsidian-bookmarks-caller";
-    version = "0.7.0";
-    hash = "sha256-4/5bKuO4uCClXt1kHAjdXqM1YlncDUPdJBeQcNLcHNw=";
+    version = "0.7.1";
+    hash = "sha256-9dRXRV7/hjAO2bRu8fZ0ru3vheleNhZ7T75/WBMVzOs=";
   };
   bookmarks-in-bases = {
     owner = "lorenbll";
@@ -6666,8 +6672,8 @@
   bragi-canvas = {
     owner = "nextbound";
     repo = "bragi-canvas";
-    version = "1.62.0";
-    hash = "sha256-W6ikuCZ7eyjKcGXn2mw92s9A1K26dVvvNMiOSwp/NwY=";
+    version = "1.63.1";
+    hash = "sha256-ceaGFzmeLRzeix8qxSe9VIJVBmhgAHV1VIXlhEOrS/4=";
   };
   brailliant = {
     owner = "mfaveri";
@@ -7004,6 +7010,12 @@
     repo = "obsidian-buba-bases";
     version = "1.0.5";
     hash = "sha256-E/Mot0nBthZIIQtxseqxfWxiuWZvKsBa64PBWuRSOf8=";
+  };
+  bubble-vault = {
+    owner = "viggomeesters";
+    repo = "obsidian-bubble-vault";
+    version = "2.13.0";
+    hash = "sha256-N15xyDLM5JOyoJPH1y6eWWMU37iydqeM5ACVSR4l6So=";
   };
   bucket-journal-sync = {
     owner = "chuyunauth";
@@ -7470,8 +7482,8 @@
   calendar-notes = {
     owner = "johannes-kaindl";
     repo = "calendar-notes";
-    version = "0.15.0";
-    hash = "sha256-f58GzVYSc8OQkEafGhjfwQUFKe3y7cRo23yeDDHZ1fY=";
+    version = "0.16.0";
+    hash = "sha256-yjTmY1L/Q7iO/Z1sfMG+u5Tymlp3P8vh4fpkLjvTQRY=";
   };
   calendar-of-notes = {
     owner = "goodjinc";
@@ -7692,8 +7704,8 @@
   camera-link = {
     owner = "san4ez-pun4ez";
     repo = "obsidian-camera-360link";
-    version = "0.8.16";
-    hash = "sha256-59b0n0pwju00aB7r4EuhkCQHJVCPs0g4BMsq3cKhV4c=";
+    version = "0.8.18";
+    hash = "sha256-iDTrIvAIEn2WSjdfSi4mactqIBYHfDiYc6Gut+AdeGY=";
   };
   cammvas = {
     owner = "cuatrecasespro";
@@ -7758,8 +7770,8 @@
   canvas-authoring = {
     owner = "guopanqi";
     repo = "obsidian-canvas-authoring";
-    version = "0.2.14";
-    hash = "sha256-aXYRIY8wgGlMMdItYpC7dYRaP26tW4VU39QAs3u9ngU=";
+    version = "0.2.15";
+    hash = "sha256-QYoWNgXHe+b00ktlJnjmU9H74BAVpKINoXTOiIohS8w=";
   };
   canvas-banana = {
     owner = "liuyangart";
@@ -8086,10 +8098,10 @@
     hash = "sha256-5vsU1Y32DlsjtfPxdi0qqKBOivprOaWbi/r7h99Kc1I=";
   };
   canvas-lod = {
-    owner = "menomemo";
+    owner = "asyuzual";
     repo = "obsidian-canvas-pro";
-    version = "0.1.1";
-    hash = "sha256-pUV10QPiIhF6XDc+o/CxMoCJPC/SgU1MePOyOZHLz/Y=";
+    version = "0.1.3";
+    hash = "sha256-XMwP2HxKQyurWcaN+vAtTdGw/6lRpWQoydbbVasUWHs=";
   };
   canvas-loom = {
     owner = "woxin667";
@@ -8204,6 +8216,12 @@
     repo = "ObsidianCanvasFixer";
     version = "1.1.2";
     hash = "sha256-Yb2jOlhvzqq01/khP5Vsjj0tdd1NXUT0MMQCiFALXos=";
+  };
+  canvas-right-drag = {
+    owner = "w-py";
+    repo = "obsidian-canvas-right-drag";
+    version = "1.0.0";
+    hash = "sha256-t7KLIh3WCm3eABiTPZ4JTnLxGduaymhAX0QAkiq+rqA=";
   };
   canvas-scenes = {
     owner = "woodoffice";
@@ -8802,8 +8820,8 @@
   chart-hands = {
     owner = "everydaymind";
     repo = "obsidian-chart-hands";
-    version = "0.12.4";
-    hash = "sha256-6dLIlAjPqSTRqgSX1thvBXPCQRr9SxL6aWmYdspJXfM=";
+    version = "0.12.5";
+    hash = "sha256-Sz3GUx0/gJs7U3CQxwecWbKF3OPQIxar0sEaCNFV7Sg=";
   };
   chartdown = {
     owner = "nossimonov";
@@ -9159,6 +9177,12 @@
     version = "0.4.1";
     hash = "sha256-QGSI7tmSne1EJRTOjTwAS6DtY80jFJRSj/uiVCqn4Jc=";
   };
+  chem-notes = {
+    owner = "bus10";
+    repo = "obsidian-chem-notes";
+    version = "0.4.4";
+    hash = "sha256-mhrssw5ggTukfP4/IeN+W4RqheqbBm6N+jiODo1LXJA=";
+  };
   chem-search = {
     owner = "ruzx";
     repo = "ChemSearch";
@@ -9336,8 +9360,8 @@
   chinese-plugin-market = {
     owner = "miaoziguan";
     repo = "obsidian-chinese-plugin-market";
-    version = "2.68.23";
-    hash = "sha256-Js/alFnBZcDnEbcYwpoWO7ilna60uxUKtDizH0i0ksY=";
+    version = "2.68.26";
+    hash = "sha256-C/zYRg0vb2OvQb7+orNG4sm1yPdKH/GwLLV/JT79YKQ=";
   };
   chinese-popover-dict = {
     owner = "kantulaev";
@@ -9531,6 +9555,12 @@
     version = "0.2.0";
     hash = "sha256-lraYkWn5h6o1Xu2VRcJvFHSHMLYivzLKHXrXXQ1roFU=";
   };
+  cifer-vault = {
+    owner = "natural-eaglets";
+    repo = "obsidian-cifer-vault";
+    version = "0.2.1";
+    hash = "sha256-LWx23pog3SU2uw836+jONCaNbICm2F+C/1Yjz2Atbs0=";
+  };
   cimu-print = {
     owner = "cimu233";
     repo = "obsidian-cimu-print";
@@ -9552,8 +9582,8 @@
   cipher-sync = {
     owner = "danny-sth";
     repo = "cipher-sync";
-    version = "3.1.0";
-    hash = "sha256-Oh6Cg5Zzjyot8j2T4K9Up02TCLr4tKych+irln+x+ts=";
+    version = "3.6.2";
+    hash = "sha256-0tx9TdN+7OFbzeysmKj3PDYZ7RU6ssHQGuOe5XehghU=";
   };
   cipherfold = {
     owner = "gkipon";
@@ -9678,8 +9708,8 @@
   citeme = {
     owner = "danielnichiata96";
     repo = "obsidian-citeme";
-    version = "1.2.0";
-    hash = "sha256-dyalTPc5tAthFZd290ochrg19B2ljWf7Gl+8Viv4sbQ=";
+    version = "1.2.1";
+    hash = "sha256-3E6CH9qUddrub7hAcu/jQ3injy7VVN//TwDdBghU3Lo=";
   };
   citizen = {
     owner = "j117mw3";
@@ -10194,8 +10224,8 @@
   cliplet = {
     owner = "namikaze-40p";
     repo = "obsidian-cliplet";
-    version = "0.4.0";
-    hash = "sha256-9xCRxYCxbaApPFGOyaKJVrcEVyfQMv1siFQ4F/ovxcE=";
+    version = "0.4.1";
+    hash = "sha256-5WN/jo0JoXhNVE/9Hn6Ps7aex5sQhXbg5rnFAycLAxY=";
   };
   clipmd = {
     owner = "clip2md";
@@ -10248,8 +10278,8 @@
   clips = {
     owner = "virus7976";
     repo = "Obsi-Clips";
-    version = "0.14.0";
-    hash = "sha256-UYCAsERHe0X8TI3U+baUNW0De85dnu1mYbFclZTetCU=";
+    version = "0.15.1";
+    hash = "sha256-WEqeifiyDg22P5rbT1y9NxLzUAhVWi4Yx4qApPRalIs=";
   };
   clipverb = {
     owner = "hardbound-studio";
@@ -10986,8 +11016,8 @@
   codex-panel = {
     owner = "murashit";
     repo = "codex-panel";
-    version = "5.19.2";
-    hash = "sha256-NNXBMny/To0zHk5718rjsnctTcTsg95ezIQpREuzxR4=";
+    version = "5.19.3";
+    hash = "sha256-2rjhM39NPu3hg03m9690NjWpv+oUZHcT6VZzOvJnArs=";
   };
   codex-session-archive = {
     owner = "nicklennonliu";
@@ -11388,8 +11418,8 @@
   command-tracker = {
     owner = "namikaze-40p";
     repo = "obsidian-command-tracker";
-    version = "0.5.8";
-    hash = "sha256-bnWeRTdlVKmiMiN8C4S8JIxm1TF9wYgArcH1SdirFSc=";
+    version = "0.5.9";
+    hash = "sha256-dKs95XDVUYDdz0Y1thDIJ+VxHAKTTKuYaJ4G68lzsVM=";
   };
   commando-command-repeater = {
     owner = "qaptoR";
@@ -11612,6 +11642,12 @@
     repo = "obsidian-conditional-properties";
     version = "0.27.1";
     hash = "sha256-foQThHWZb2Sb7MIuAUw/gRzt+BDmIxAbW78hOsENb0k=";
+  };
+  conf-doc = {
+    owner = "wkmcyz";
+    repo = "obsidian-conf-doc";
+    version = "3.2.0";
+    hash = "sha256-OiQyMuldvMIrgrlr6+kBUuCuxMZPnAWwevV7cfbNmzg=";
   };
   confession-reference = {
     owner = "jpbigs";
@@ -12240,8 +12276,8 @@
   copy-as-file = {
     owner = "g-jw";
     repo = "obsidian-copy-as-file";
-    version = "1.0.0";
-    hash = "sha256-I0S9O07JqUeqePAlOzT9xL4elKwvbe9mxLZbBTppRkY=";
+    version = "1.1.0";
+    hash = "sha256-vIgeqlDKd7Dpw/rb2J2P+Y48CuRZmOC9b/ZNpZSXW9c=";
   };
   copy-as-html = {
     owner = "jenningsb2";
@@ -12576,8 +12612,8 @@
   correcteur-grammalecte = {
     owner = "jorouquette";
     repo = "grammalecte-obsidian-integration";
-    version = "1.0.1";
-    hash = "sha256-wInCU9N5RYzSn5nd7vBYwZwZQKy7neEXQYTk6KjYLNA=";
+    version = "1.6.0";
+    hash = "sha256-3fUuy33PH1zbr3W68wOLz1Kca8iXx4l+sPfqWhSfYHs=";
   };
   cortana = {
     owner = "fabianferno";
@@ -12696,8 +12732,8 @@
   course-wiki = {
     owner = "yizhi-q";
     repo = "obsidian-course-wiki";
-    version = "1.4.1";
-    hash = "sha256-VvvMFBTq4PvPh1TJkkTMJoorVMUEbdX23cy9Z2aReDk=";
+    version = "1.5.0";
+    hash = "sha256-c4SRZ8dwdEy7xmguxhcM4Exa0zu3dfN1uEqsUDkplR4=";
   };
   covault = {
     owner = "leweii";
@@ -12708,8 +12744,8 @@
   cover-banner = {
     owner = "frimpsjoek";
     repo = "cover-banner";
-    version = "0.6.10";
-    hash = "sha256-LKNrYKD57gratHfm7XoA0Y2JA6fZkM59/hbHRPOQhVI=";
+    version = "0.7.0";
+    hash = "sha256-aDgSU9AFYrz4623zn5MD7DBEehlwiG/U31JE7H9LN5k=";
   };
   cover-image = {
     owner = "mircomacrelli";
@@ -12858,8 +12894,8 @@
   creator-studio = {
     owner = "nelxson2099";
     repo = "obsidian-creator-studio";
-    version = "1.0.2";
-    hash = "sha256-KBIrY6vqzfnDQs6/gIbuaOQz31t4Qoup9B/LswL5x1o=";
+    version = "1.1.1";
+    hash = "sha256-O5aNxORiMAZ/R2ui/SCsThJLILMEOx6vHIDTGF6DPH4=";
   };
   credential-manager = {
     owner = "pinei";
@@ -13638,8 +13674,8 @@
   dada-todo-list = {
     owner = "plover-py";
     repo = "obsidian-DadaTodoList";
-    version = "0.16.2";
-    hash = "sha256-9POdFxcwm34o2r0FbxGoDQcqiz95ogFbiPJShxL6I/c=";
+    version = "0.17.0";
+    hash = "sha256-bxnIoC3Z+zHzSEpIdd5ceT5PAEe/o04nyOHn/cwh8K8=";
   };
   dagens-ord = {
     owner = "kouge0510";
@@ -14055,6 +14091,12 @@
     version = "0.6.0";
     hash = "sha256-nThJOkuZFR9Fbn2vjxpxf9P2gVgM/hdFdH3tX5QFg2I=";
   };
+  daily-workbench = {
+    owner = "beaufang";
+    repo = "daily-workbench";
+    version = "0.71.1";
+    hash = "sha256-kpHLuR0SM2PAOMD2XM2shp4rT3B6Nn3ea6nZDIWfKrw=";
+  };
   dailytodo = {
     owner = "aaronarcade";
     repo = "Obsidian-Daily-Todo";
@@ -14202,8 +14244,14 @@
   data-fetcher = {
     owner = "qf3l3k";
     repo = "obsidian-data-fetcher";
-    version = "1.3.0";
-    hash = "sha256-+oEuIxSBwWB5Pqvam9urkQnawq8SAxP0ocMzttSAtNI=";
+    version = "1.3.1";
+    hash = "sha256-CheTrFZPxXSeSLny2pQYStfC0qE5M6JS1qikbMFDN2I=";
+  };
+  data-file-preview = {
+    owner = "anomot";
+    repo = "data-file-preview";
+    version = "1.0.0";
+    hash = "sha256-xkfmoiRC4/aMQ3dDHLNt9u+lGqd4vxlEethpKybk3xU=";
   };
   data-files-editor = {
     owner = "zuktol";
@@ -14304,8 +14352,8 @@
   date-inserter = {
     owner = "namikaze-40p";
     repo = "obsidian-date-inserter";
-    version = "0.7.7";
-    hash = "sha256-lcs+/Z3VYWBM7TEX7Uaa44C5rPwZwubrRhasmSVXH7c=";
+    version = "0.7.8";
+    hash = "sha256-giZgyQaQxUtKGlraw558OvUB30m/rARSZt2cSIqsOZc=";
   };
   date-linker = {
     owner = "tecipry";
@@ -14336,6 +14384,12 @@
     repo = "obsidian-date-range-expander";
     version = "1.0.2";
     hash = "sha256-QPsyxvA4fBWnIQhG3/oQ3Wc02NIlEouIzcsFpB9DNQ4=";
+  };
+  date-shift = {
+    owner = "taigakoizumi";
+    repo = "date-shift";
+    version = "1.0.0";
+    hash = "sha256-OCuVBP26ehrsVzLeMKJs/0+4ohgAqCxTzm1VRczZH90=";
   };
   date-suggest = {
     owner = "jd-paul";
@@ -14433,6 +14487,12 @@
     version = "1.0.0";
     hash = "sha256-qxOrIpEQb4mpt8dETQ4khjFxux+ym+51DXv7LX00PR4=";
   };
+  daybar = {
+    owner = "afskylia";
+    repo = "obsidian-daybar";
+    version = "1.1.1";
+    hash = "sha256-zIt8xoBEZbfCGrldjL9t2PO4hLQWHmFp9TeI+O/Mqsc=";
+  };
   daybook = {
     owner = "patilsaurabhd";
     repo = "daybook";
@@ -14442,8 +14502,8 @@
   daybrief = {
     owner = "andreykolygin";
     repo = "obsidian-daybrief";
-    version = "0.11.0";
-    hash = "sha256-BuFcKwns87NKayto8Q7NeV54y7n9wq+Qgca3un6XCrI=";
+    version = "0.11.1";
+    hash = "sha256-zZjofQmfKKKA97dO7vg5p/pWkDmzoSjYQHtTWYdVUo4=";
   };
   daydav = {
     owner = "haoenz";
@@ -14478,8 +14538,8 @@
   daylight = {
     owner = "gonsix";
     repo = "daylight";
-    version = "0.5.4";
-    hash = "sha256-jV3PjfYLf9fK4n/2pzEwJ/TDhjHKWbn4MyuH9eIW6xY=";
+    version = "0.5.5";
+    hash = "sha256-OoIZk2ye+i6ZnmbSs90G+3bQ6dxL8CLOHapamyYRCJc=";
   };
   dayline = {
     owner = "hailp-vn38";
@@ -14562,8 +14622,8 @@
   dbml-layout = {
     owner = "burapol01";
     repo = "dbml-layout";
-    version = "1.2.1";
-    hash = "sha256-V1AvoW9BJOWJoov9e6P1Km1JG/J2dwznpqHRrB+gduw=";
+    version = "1.2.4";
+    hash = "sha256-sjtsnGwbhARlfGfn0RICa/Le7OfWgG+9+0uUsfZttOE=";
   };
   dbml-studio = {
     owner = "akonyshev";
@@ -14610,8 +14670,8 @@
   decaf = {
     owner = "cgore";
     repo = "decaf";
-    version = "1.4.0";
-    hash = "sha256-3sU7+wI7jjmOrF4q8Rndm9wy8raBeP/cHHLmwusd0XQ=";
+    version = "1.5.1";
+    hash = "sha256-d1WSSwIDmOt57Qi9fYCJYX7ILZ0rXdC18TJ/SgZm2OE=";
   };
   decimator = {
     owner = "henrycondon";
@@ -15096,8 +15156,8 @@
   dgmo = {
     owner = "diagrammo";
     repo = "obsidian-dgmo";
-    version = "1.38.27";
-    hash = "sha256-Lv4ZjI6X2mnNSHlvQPM5VX467OJsUfMoVWbHWBclt5Y=";
+    version = "1.38.28";
+    hash = "sha256-dBAQxGnH+93OS8dbefpQcMOFpYazp4U1fKnCFQi4U4c=";
   };
   dgracy-application-flow = {
     owner = "dgracy";
@@ -15114,8 +15174,8 @@
   diachronic = {
     owner = "johannes-kaindl";
     repo = "diachronic";
-    version = "0.8.0";
-    hash = "sha256-6e+41fzLUiecqvDEbvBMt4vWCPuvPIlcWFwZJ8OSPlU=";
+    version = "0.9.0";
+    hash = "sha256-zhNV6jDOEzkXc9RVuWsh/NrpI5F3voRw4x15aAOeXCQ=";
   };
   diacritics-free-search = {
     owner = "spenhos";
@@ -15600,8 +15660,8 @@
   diwan-independent = {
     owner = "thehaseebshah";
     repo = "diwan-sync";
-    version = "0.9.2";
-    hash = "sha256-0JegdfRnK/EFp4FgQuhr0p4UH1yg2yvhSuhpY4IDYHQ=";
+    version = "0.9.3";
+    hash = "sha256-I0mWoEaPcdCUW1egQPSiWZ9oS/KJeW6Fu9IYtPCbfNA=";
   };
   dlink = {
     owner = "marcbolo";
@@ -16302,8 +16362,8 @@
   drawpad = {
     owner = "johannes-kaindl";
     repo = "drawpad";
-    version = "0.1.1";
-    hash = "sha256-iffN3SJb9tjb/FY+aVcvVFRxlMFP1b6S+E152XMxpGE=";
+    version = "0.1.2";
+    hash = "sha256-mLDaexQuFQcQoK0fW4SzYlD5KmAS1gbdCZt/aTCFgQU=";
   };
   drawsteel-hero-importer = {
     owner = "zachhall";
@@ -16488,8 +16548,8 @@
   dsh-harness = {
     owner = "hjxcloud-tech";
     repo = "dsh-harness";
-    version = "3.3.4";
-    hash = "sha256-4mrUB1jSKpqqjJ5ZWH6UFoWh/UbnBy2ogUCLghSj2C0=";
+    version = "3.3.7";
+    hash = "sha256-s7/UhWCI9d8Tc/CXIWXSK7ESc9r1Oo2tp7qjrYi/kP4=";
   };
   dsh-math-assistant = {
     owner = "maple110011";
@@ -16608,8 +16668,8 @@
   duplicate-link-file = {
     owner = "ikkp";
     repo = "obsidian-duplicate-link-file";
-    version = "1.1.0";
-    hash = "sha256-cK7sYcOt9JEbkijle3MadhKbqOviqnPPDjYdARtRung=";
+    version = "1.1.1";
+    hash = "sha256-bvTudgzPrv4VUW7+XOj7v71+YOcL2RziSMlNOg98Xuk=";
   };
   dust-calendar = {
     owner = "a-nano-dust";
@@ -17148,9 +17208,9 @@
   };
   edit-link-alias = {
     owner = "mnaoumov";
-    repo = "obsidian-edit-link-alias";
-    version = "1.7.0";
-    hash = "sha256-EVcL0uhZMC6S++CL6HvAe4XhW5ncR1F94izAfmfvbfk=";
+    repo = "obsidian-link-editor";
+    version = "1.8.0";
+    hash = "sha256-DxMsA3GKxDsybIeMraenyyy4KTSSge6/TtAgt8b6lQI=";
   };
   edit-mdx = {
     owner = "timppeters";
@@ -17335,8 +17395,8 @@
   element-atlas = {
     owner = "taigakoizumi";
     repo = "element-atlas";
-    version = "1.0.0";
-    hash = "sha256-qMdEzJj7swzSaA9nLVNWvJh+lqZfPP5wNwFqJEVKPeg=";
+    version = "1.1.0";
+    hash = "sha256-mUM1fzs870rUzK/VsDLyVSJgUvdL4VsgeJ4mumpV4jo=";
   };
   eleven-days = {
     owner = "dyllonwright";
@@ -18427,8 +18487,8 @@
   excel-hands = {
     owner = "everydaymind";
     repo = "obsidian-excel-hands";
-    version = "0.2.0";
-    hash = "sha256-bnAUHdAQMW2ficJUmREglZ89Klwx+qoWmqsxSdTBKL0=";
+    version = "0.3.0";
+    hash = "sha256-tO4jG9S+Lf8fNkQgowOgTbqcOzhS+vGUINfVI+HoLrM=";
   };
   excel-lite = {
     owner = "nightfall-yl";
@@ -18595,8 +18655,8 @@
   explorer = {
     owner = "manemajef";
     repo = "obsidian-explorer";
-    version = "1.5.8";
-    hash = "sha256-ET+ZziLak9yuS+U/MRDr6lul6l/1Kp/LaAWnF2L3PJw=";
+    version = "1.5.9";
+    hash = "sha256-fDh6oJ8AlV4bAm1ZU6tHvgUOhcgCiwBz99piSiNZUSE=";
   };
   explorer-categories = {
     owner = "jdaehler";
@@ -18871,8 +18931,8 @@
   external-links-icon = {
     owner = "moziar";
     repo = "obsidian-external-links-icon";
-    version = "1.5.1";
-    hash = "sha256-dx92DaqraGuF6LinqdBv+qfWHnsIKgq0lWY0qjpaxJA=";
+    version = "1.6.0";
+    hash = "sha256-DY6MkBFguGBycBqDXCnN0onywcW759j3vtAluYj3Az8=";
   };
   external-links-view = {
     owner = "theamritanair";
@@ -18985,14 +19045,14 @@
   fakecard = {
     owner = "godfatherlg";
     repo = "fakecard";
-    version = "1.0.96";
-    hash = "sha256-qW14WQpczXvTOwRG65y/rzE/YKUHteMlo7SoDFtPQnA=";
+    version = "1.0.100";
+    hash = "sha256-qpYYcXSYEJjzge/2Ebw8j7DDfr1hGKp8wLdbqO9fybE=";
   };
   fakelink = {
     owner = "godfatherlg";
     repo = "fakelink";
-    version = "1.24.38";
-    hash = "sha256-nH75AkPL9PXIp86hNO8ufS5qOwdVO/RlLf+Z+s3dfn8=";
+    version = "1.24.39";
+    hash = "sha256-mcGkUcAq+B2VJRLZnSmwDf3C0sdPzWtxgJluEkBpbi8=";
   };
   familiar = {
     owner = "bardicus-kilgore";
@@ -19115,10 +19175,10 @@
     hash = "sha256-wS9sIvGCTvyYvvUJo8X9jynYDl1a87exB4+t8qcplwY=";
   };
   fast-note-sync-rev = {
-    owner = "lmce72";
+    owner = "sliverwind-ginnokaze";
     repo = "obsidian-fast-note-sync";
-    version = "2.4.4";
-    hash = "sha256-t5YWTfxT95z8G4vUqzVVagSAq1pkkh/FASusLd9AamA=";
+    version = "3.0.255";
+    hash = "sha256-V6vsU3gFOS3ubcnsNA9PgSu2pxTIgG9wjvfpfDDPktw=";
   };
   fast-text-color = {
     owner = "superschnizel";
@@ -19225,8 +19285,8 @@
   feedian = {
     owner = "matthew-pot";
     repo = "obsidian-feedian";
-    version = "0.32.2";
-    hash = "sha256-tfu7qhOTXyWim7+kiado3FaZ/20zlj2pO5ipKt/8aLc=";
+    version = "0.36.0";
+    hash = "sha256-LBuRgftbNNxuO+qVRJNtQJCD8F5VsnF3cvUIiNEpGy0=";
   };
   feedly-annotations = {
     owner = "fleker";
@@ -19309,8 +19369,8 @@
   feishu-lite-blocks = {
     owner = "continuing2022";
     repo = "Feishu-Lite-Blocks";
-    version = "1.2.0";
-    hash = "sha256-7AGYOXIIhm+/Ucl2MhhJmROlmwj2lhEYEjhBevyPm4I=";
+    version = "1.3.3";
+    hash = "sha256-RjlmSh4X/16tzdYEerah+Klzt+1k8m3oyMopChdR4SA=";
   };
   feishu-outline = {
     owner = "lzjin426";
@@ -19441,8 +19501,8 @@
   fifth-edition-vault = {
     owner = "gabrielegarulli";
     repo = "fifth-edition-vault";
-    version = "0.4.0";
-    hash = "sha256-LuPXPGQZINFikK8JKDiMWcnn/d8DGIXLnyKDBQk2esU=";
+    version = "0.5.0";
+    hash = "sha256-VkgZWc7+kaGyly81VsqrVVyKrDODqFAlsCnH812JeqI=";
   };
   fig-view = {
     owner = "ncepuee";
@@ -19491,6 +19551,12 @@
     repo = "obsidian-filamental";
     version = "2.2.0";
     hash = "sha256-fUcdeQkB7hC9M0Mm22fj8tukKygABZpR0htLgCPC3wE=";
+  };
+  file-boards = {
+    owner = "wapply";
+    repo = "obsidian-file-boards";
+    version = "1.0.1";
+    hash = "sha256-JhoCDOOOt5EaXcesEHWWZLg4JhzODhqzaKIandOgoGY=";
   };
   file-bundles = {
     owner = "mnaoumov";
@@ -19942,6 +20008,12 @@
     version = "0.2.1";
     hash = "sha256-fx73+3KX84biUzT86ZirOhZM9ovQBNMK1BJ8kBP9Mm0=";
   };
+  finances-daily = {
+    owner = "nelxson2099";
+    repo = "obsidian-finances-daily";
+    version = "1.1.13";
+    hash = "sha256-//EfghmCy/m12nWxVOhyaoNiwvlsJOQlC54LkCVOOyA=";
+  };
   finances-pipeline = {
     owner = "yaloalo";
     repo = "obsidian_finances";
@@ -20002,12 +20074,6 @@
     version = "0.3.1";
     hash = "sha256-qD1Rk7zMaMVb3bmJSjSNHnnfAhfm/9jrYPNaBYxZ93Q=";
   };
-  findoc = {
-    owner = "studiowebux";
-    repo = "obsidian-findoc";
-    version = "0.9.0";
-    hash = "sha256-OHenZXWZXHojH22qP4Byx2jM7SVb+/del02siKDrvxo=";
-  };
   finenotes = {
     owner = "joost-8";
     repo = "FineNotes";
@@ -20023,8 +20089,8 @@
   fingertip-translation = {
     owner = "huangchen-byte";
     repo = "obsdian-fingertip-translation";
-    version = "1.2.0";
-    hash = "sha256-Y4IruLpqHBv8n+vuhuVE+iTDWmen5EmOxa8urNyi6Gc=";
+    version = "1.3.1";
+    hash = "sha256-6F3jMV7Uuj/rVbha61oQwshHwnSXmn6rYBPJTKMhoXQ=";
   };
   finition = {
     owner = "tcrouzet";
@@ -20203,8 +20269,8 @@
   flashcard-studio = {
     owner = "almalkiid";
     repo = "flashcard-studio";
-    version = "0.27.1";
-    hash = "sha256-4khf4WFSO9fdAJy9U/Husy+/KgZFej0mZKMYakhUDHE=";
+    version = "0.29.0";
+    hash = "sha256-TwJQWMmsu0zUPi5ZpfNQw+g4zlqsBKcYS8rqQRDlgSg=";
   };
   flashcards-llm = {
     owner = "crybot";
@@ -20227,8 +20293,8 @@
   flashidian = {
     owner = "dimagious";
     repo = "flashidian";
-    version = "0.12.0";
-    hash = "sha256-qNKUuYD28nBSu9ziIMXgOPx7vzSAUd/czsrIhuqg0SQ=";
+    version = "0.13.0";
+    hash = "sha256-0iRgemhK3IUBeEbrieVCvtKGd89beTZFE7HAMixvWdw=";
   };
   flat-financing = {
     owner = "pranjulsingh";
@@ -20277,6 +20343,12 @@
     repo = "fleurpilot";
     version = "1.7.8";
     hash = "sha256-2ADsNFpamCyPyVYYpWnWU+G3S2dL0YFANYg46RtjZ9Q=";
+  };
+  flex-table-width = {
+    owner = "ritalee2333";
+    repo = "flex-table-width";
+    version = "0.1.1";
+    hash = "sha256-4v+UR4M2Hr0JxaEfVF0f+yQDF5iW78sT9pimcjhEACU=";
   };
   flexible-line-width = {
     owner = "autummu2";
@@ -21127,8 +21199,8 @@
   folder-notes = {
     owner = "lostpaul";
     repo = "obsidian-folder-notes";
-    version = "1.8.28";
-    hash = "sha256-Oy2KO0y+Trke9mq7EkOOP1GvTRokOo2YDzPuOjAdxt0=";
+    version = "1.8.29";
+    hash = "sha256-47OaT+iFwf19ce0vuPUfaPiIzQD5BFltIigf3bP63ZA=";
   };
   folder-overview = {
     owner = "lostpaul";
@@ -21325,8 +21397,8 @@
   folio-canvas = {
     owner = "croliondl";
     repo = "Folio-Canvas";
-    version = "0.6.2";
-    hash = "sha256-QAT3aiG/e4Ls+xwIU4b0VdYi8wXMVpmek9YYJm5C/NE=";
+    version = "0.6.4";
+    hash = "sha256-OZGtaKdqJ6QeshLeFdCwoUbFBJPizGxqFsDccDmBxRs=";
   };
   folio-shelf = {
     owner = "klawns";
@@ -21907,8 +21979,8 @@
   full-keep-mode = {
     owner = "leuenberger";
     repo = "obsidian-full-Keep-mode";
-    version = "2.5.36";
-    hash = "sha256-ftnWfE0WyvyAOelchGmWaq5xB4qoBp7ofj8hUs93N1g=";
+    version = "2.5.39";
+    hash = "sha256-1wsm360QV6UyKx9MxFwYFGY+dlLzrTcilE0BpQ9NT6s=";
   };
   full-screen-cross-platform = {
     owner = "DonkeyPacific";
@@ -22561,8 +22633,8 @@
   ghostline = {
     owner = "johannes-kaindl";
     repo = "Ghostline";
-    version = "0.8.2";
-    hash = "sha256-iJKlD7zrCLPPA54cHESjaoi6E64XbOBs/VhK/8ERwJw=";
+    version = "0.8.3";
+    hash = "sha256-kZndKHsKdJNvD7oIuv0+oP4IgIrdqPuL5UDeEowFmB0=";
   };
   ghostmark = {
     owner = "iceblyte";
@@ -22921,8 +22993,8 @@
   github-issues = {
     owner = "lonoxx";
     repo = "obsidian-github-issues";
-    version = "1.10.1";
-    hash = "sha256-9HJ3AuG3e8248qtlgOx6jdohV2CZcLgCCKUNcRTCZf4=";
+    version = "1.10.2";
+    hash = "sha256-oBh5X378OcsL6NkQdtLqkuEOG/EG5fKND3RtPCaShtc=";
   };
   github-octokit = {
     owner = "rhoades-brown";
@@ -23311,8 +23383,8 @@
   gmail-crm = {
     owner = "kayacancode";
     repo = "obsidian-gmail-crm";
-    version = "1.2.0";
-    hash = "sha256-kDVQL9ppYfsfeGnRzC4Y0n0M6qbHoPn/Gxtfz6GnYMQ=";
+    version = "1.2.1";
+    hash = "sha256-SiQiIER8NXd+CWHPE16iKW4IsK+kdmdUT1K15KisYzY=";
   };
   gmail-mailbox = {
     owner = "nabheetcloud";
@@ -23419,14 +23491,14 @@
   gogoga-image = {
     owner = "jackweigogoga";
     repo = "gogoga-image";
-    version = "0.31.0";
-    hash = "sha256-ytw8IkqpSelRE9xEf/1RqifmYSgQ8gY5MycNCtBqbho=";
+    version = "0.32.0";
+    hash = "sha256-eivXVcuft7etwXYo6b638b2rw3cirrbR723GhJsqBDk=";
   };
   gogoga-mindmap = {
     owner = "jackweigogoga";
     repo = "gogoga-mindmap";
-    version = "1.47.0";
-    hash = "sha256-YtzuJvos7qkaTXHIUL/NFprN6wE2X+9Dt0NnmLhMxsY=";
+    version = "1.49.0";
+    hash = "sha256-DjQCHfCjXQ9TaUieP0lhjLq8gxU2YzE5dWDiTi8QpyI=";
   };
   gogoga-outline = {
     owner = "jackweigogoga";
@@ -23437,8 +23509,8 @@
   gogoga-table = {
     owner = "jackweigogoga";
     repo = "gogoga-table";
-    version = "0.59.0";
-    hash = "sha256-xzLYBnXf6tNQKu8Z6TivIni+RcC5TgRQnVVxuohk5fk=";
+    version = "0.61.0";
+    hash = "sha256-0GYEemh73gycTHeBMxfOpHdOW5E1VLwvL5J66/7cus8=";
   };
   goko = {
     owner = "artem-levchenko-2";
@@ -23611,8 +23683,8 @@
   google-drive-sync-plus = {
     owner = "tanguykonan";
     repo = "Obsidian-Google-Drive-Sync";
-    version = "1.0.4";
-    hash = "sha256-XV0cAO6vYtsXNZakKma0jrd1kOvBimv20/pZRwGZnL8=";
+    version = "1.1.0";
+    hash = "sha256-IiIgov/oRcLhX8PfE60Zu2be5exOHkHf7o3hh0wHGy0=";
   };
   google-drive-vault-sync = {
     owner = "haniewicz";
@@ -24121,8 +24193,8 @@
   grid-multitable = {
     owner = "rockdork";
     repo = "grid-multitable";
-    version = "1.0.4";
-    hash = "sha256-ENE0yCzmIPG7me3UAjdhzwgXEWZpckq7VwVVI3Mw7ng=";
+    version = "1.0.5";
+    hash = "sha256-gpCmrW4OS/KglTsnNCLEuSfV6VfBtyFuNPtqCBX59gE=";
   };
   grid-note = {
     owner = "dcx199302";
@@ -24607,8 +24679,8 @@
   handnote = {
     owner = "pilgrimagecoding";
     repo = "obsidian-handnote-public";
-    version = "0.13.4";
-    hash = "sha256-Z3rzuNU+EM5eySyL5/0yT1N70zOiZCNxClk5YBJznRk=";
+    version = "0.13.5";
+    hash = "sha256-aje/O/zM7jbWLn1GMagVQRdCIER3qfwXptv43IUYejk=";
   };
   handnote-canvas = {
     owner = "tienpds-c-i-b255555";
@@ -24751,8 +24823,8 @@
   harada-grid = {
     owner = "ze-zeone";
     repo = "obsidian-harada-grid";
-    version = "1.1.0";
-    hash = "sha256-VptDPYpkmkEo8p3uYvLge830eM9jn8j1HzvGxPlCxmo=";
+    version = "1.1.1";
+    hash = "sha256-CgWJDc3wuSauoBtvko094U3MZDdPEc+Yu32wc2U4JXI=";
   };
   harada-method-goals = {
     owner = "gzd2032";
@@ -24897,6 +24969,12 @@
     repo = "HDLDiagram";
     version = "0.4.7";
     hash = "sha256-bD7vo/bAe3l3aZRQTz4oPQicqtG8zrO8Hd1qJX5Y0vg=";
+  };
+  headache-diary = {
+    owner = "viggomeesters";
+    repo = "obsidian-headache-diary";
+    version = "0.3.0";
+    hash = "sha256-c3Do6SywOk0PG+OSodM+goH+cTdRfarasXpmfQnIpjI=";
   };
   header-adjuster = {
     owner = "netajam";
@@ -25393,8 +25471,8 @@
   hidden-folders-access = {
     owner = "dsebastien";
     repo = "obsidian-hidden-folders-access";
-    version = "2.2.2";
-    hash = "sha256-LJtIwdSBGmd5AjhD7UlF+tcTDqs4enZv46kGwrVkkRI=";
+    version = "2.2.3";
+    hash = "sha256-MYNMqd+6zC5XboOG5B7UdYBGOwadKshG2OZlWII+YAw=";
   };
   hidden-hyperlinks = {
     owner = "lawrencefeng17";
@@ -26053,8 +26131,8 @@
   hovernotes = {
     owner = "hovernotes";
     repo = "hovernotes-obsidian";
-    version = "1.0.1";
-    hash = "sha256-Tm40v/SFiO4dVXPp3ibaAf59bO3G/3Yu3JZFPsVSk7M=";
+    version = "1.2.0";
+    hash = "sha256-nfF9UB9QHkHxSelTDkUGuyPuCrS2UZqFGy8OX9NdOWM=";
   };
   hr-timestamp = {
     owner = "jhihjian";
@@ -26368,17 +26446,17 @@
     version = "1.0.1";
     hash = "sha256-leMXy58hmSX1e2fzuTVnnRT3bjaETrpCLwA+F8rbgJU=";
   };
-  hudson-auto-organizer-ai = {
-    owner = "tutivsoft-com";
-    repo = "Hudson-Auto-Organizer-AI";
-    version = "3.16.14";
-    hash = "sha256-T9L/PgfUgD6zTqfKCwPW5UcIfeI0RYe6v9yD7LiXzzw=";
-  };
   hue-md = {
     owner = "spingras";
     repo = "hue-md-obsidian";
     version = "0.2.9";
     hash = "sha256-uCK2Y9K8aNDZdH7+pyJcjenbFuuXZSgaePH9j1VwswU=";
+  };
+  hueke = {
+    owner = "stellarator-studio";
+    repo = "hueke-obsidian";
+    version = "0.0.6";
+    hash = "sha256-mwl/ww5K+Oy8qm+ue88eBcJxKvZdK8kb8SJCYZDXamc=";
   };
   hugo-codeblock-highlight = {
     owner = "aarol";
@@ -26437,8 +26515,8 @@
   hwp-hands = {
     owner = "everydaymind";
     repo = "obsidian-hwp-hands";
-    version = "0.5.0";
-    hash = "sha256-BqNJsfmSi+dK2ux37jZRXj4VqUIysiq5jNqxOpH/0EE=";
+    version = "0.5.1";
+    hash = "sha256-yQ2LoEFbidfmPLw5EX/Z+p8bJl607+odw5VVnV2ncNY=";
   };
   hwp-to-pdf = {
     owner = "kathar0s";
@@ -26614,6 +26692,12 @@
     version = "1.0.3";
     hash = "sha256-aumKDzeKOJfrcIf1DcqhrZeyMEWlr55S5JSXHEh+icQ=";
   };
+  icon-atlas = {
+    owner = "danny-sth";
+    repo = "icon-atlas";
+    version = "1.1.2";
+    hash = "sha256-/BHctNcBBLg3+MSCdSOXNAaPwfmdaEELMDsru8FJQkY=";
+  };
   icon-board = {
     owner = "rk-admin-01";
     repo = "obsidian-icon-board";
@@ -26787,6 +26871,24 @@
     repo = "obsidian-id-from-title";
     version = "1.0.0";
     hash = "sha256-7z2t4/AcQYuu/jjBdOALun0yCpDTdEtDemQS38iNZYo=";
+  };
+  ide-line-jump = {
+    owner = "vneo-m";
+    repo = "obsidian-ide-line-jump";
+    version = "1.0.1";
+    hash = "sha256-GLuj4HlVvng1sIEnNPWtRjrV5YevzbxZ/pxjDy49+p4=";
+  };
+  idea-analytics = {
+    owner = "lithos2004";
+    repo = "idea-analytics";
+    version = "0.1.0";
+    hash = "sha256-ZalFI0bSHvlutVwqVIA3eqvwzEVBC5TAXUTynG0p02I=";
+  };
+  idea-ledger = {
+    owner = "lithos2004";
+    repo = "idea-ledger";
+    version = "0.3.1";
+    hash = "sha256-8fZu96vE6dUN2MM8urkL5A4Fkru4BVZGeJqJyNkbKUo=";
   };
   idea-vault = {
     owner = "nooshinjava";
@@ -27001,8 +27103,8 @@
   image-converter = {
     owner = "xryul";
     repo = "obsidian-image-converter";
-    version = "1.5.18";
-    hash = "sha256-d6iRfUq0/nVinP/ecMPR+iXSh3EsEsvg2H+Ge5W6CHw=";
+    version = "1.5.19";
+    hash = "sha256-9jCIvSuEk2r6ChdVuDQ0te0pOmE/wdpF7j+t+QzXwt0=";
   };
   image-copy-reveal = {
     owner = "rainajia716";
@@ -27337,8 +27439,8 @@
   image-to-markdown = {
     owner = "johannes-kaindl";
     repo = "image-to-markdown";
-    version = "0.42.1";
-    hash = "sha256-ZpL7vHdady1v1vR/DjQ0E0x4hEYM+eAaZmJs5SRWOpQ=";
+    version = "0.42.2";
+    hash = "sha256-hU7w7UXyrBbHYRqU0CP/lceCeTp7Vx+MEpRsx15h6yE=";
   };
   image-to-text-ocr = {
     owner = "dario-baumberger";
@@ -27811,8 +27913,8 @@
   infostacker = {
     owner = "taskscape";
     repo = "InfostackerPlugin";
-    version = "1.1.4";
-    hash = "sha256-RCYpG3oo6lxGy5MStPP4kVUmVYSkUAYg+4WTQiCdZU0=";
+    version = "1.1.6";
+    hash = "sha256-pz+ZE8yX+M0gXKeO2SLWZ1byVJ1fXjFr0oF44AYNxkU=";
   };
   infranodus-graph-view = {
     owner = "noduslabs";
@@ -27829,8 +27931,8 @@
   ingot = {
     owner = "bkaczko";
     repo = "ingot";
-    version = "0.1.1";
-    hash = "sha256-5Pq1OnyCZ57Ia+OClSLyAzpo+lP5ABImIGIlspQ/gR8=";
+    version = "0.2.0";
+    hash = "sha256-PjwRPnQ1mzwElEH9gWbnbGJJ/l5kvwq/yIw05Yp+5KU=";
   };
   ingrain = {
     owner = "butterflyx";
@@ -27928,6 +28030,12 @@
     version = "1.16.3";
     hash = "sha256-ShRbsCIkf0lCrEFDNqp4Q8dTwyareydmu/bqXLx3nS0=";
   };
+  inkcommons = {
+    owner = "inkcommons";
+    repo = "inkcommons-obsidian";
+    version = "0.7.1";
+    hash = "sha256-ALjUdPbotjf20d5/f/vOEz4aim7Dnl50iuaKtaphPTk=";
+  };
   inkdown = {
     owner = "stanh123h";
     repo = "obsidian-inkdown";
@@ -27937,8 +28045,8 @@
   inkedmark = {
     owner = "pcrausaz";
     repo = "obsidian-inkedmark";
-    version = "1.5.3";
-    hash = "sha256-yIigpF0AK0vqryQqJwmadBepKttLCa9CZaDjeSba5Gk=";
+    version = "1.5.4";
+    hash = "sha256-1LEax+0VA52ya8A5S15Z20JompAizFgljkWODjlt3+M=";
   };
   inkidian = {
     owner = "toffalori";
@@ -28033,8 +28141,8 @@
   inkswell = {
     owner = "leethobbit";
     repo = "obsidian-inkswell-plugin";
-    version = "1.28.1";
-    hash = "sha256-MVCYxMIq4gOVcZf9gZ7XI9JrYl69RNB+ggRL2aBp2PU=";
+    version = "1.29.0";
+    hash = "sha256-U7qxznPYvQWnVPL2hwrZ1TPimhkye3WScXJWCc7cExk=";
   };
   inkwell = {
     owner = "martinbixente89-lab";
@@ -28189,8 +28297,8 @@
   inline-kanban = {
     owner = "rowenazhanye";
     repo = "obsidian-inline-kanban";
-    version = "1.2.2";
-    hash = "sha256-b5VDSg5aJW8+QlJTb9jrmXkYnhbtK8lrSe3DdIWm+/o=";
+    version = "1.3.0";
+    hash = "sha256-6BfRHb0ZR7rNBZz47SAvjHjb2ob+YW3Y2ewqFcZf7fA=";
   };
   inline-link-suggestions = {
     owner = "laughedelic";
@@ -28327,8 +28435,8 @@
   inscriptum = {
     owner = "inscriptum";
     repo = "obsidian-plugin";
-    version = "0.21.1";
-    hash = "sha256-kTYt5LT2xo/NiUZFZ3RqRDgYZK8xEQ4705eDFlgOtxg=";
+    version = "0.22.1";
+    hash = "sha256-DlRAcVw0NTrcBciBw1lctRQcFW9J05B/jkF1BlyYpcE=";
   };
   insert-arknights-url-banner = {
     owner = "rerurate514";
@@ -28423,8 +28531,8 @@
   insightpage-style = {
     owner = "3-ark";
     repo = "Insightpage-style";
-    version = "1.4.1";
-    hash = "sha256-wlMW1khaF2J533GJYpxLD0IN4s9IJUbBffmUNX+Ig+g=";
+    version = "1.4.2";
+    hash = "sha256-yaPd0uPn6Viba7042aISo7/tFOVHuGsNb/vymxlnxuw=";
   };
   insta-toc = {
     owner = "iLiftALot";
@@ -28891,8 +28999,8 @@
   jdoc = {
     owner = "jacorycyjin";
     repo = "obsidian-jdoc";
-    version = "1.3.2";
-    hash = "sha256-UMeih53re5KIviU4Fg7f+zki9tnnUk7QCrBoyXR5G04=";
+    version = "1.4.0";
+    hash = "sha256-C51O00MEyOAtgS2E28VRwh8ddvzhFideYWi94JTm6DA=";
   };
   jelly-snippets = {
     owner = "rabirabirara";
@@ -29041,8 +29149,8 @@
   jitai = {
     owner = "weitero";
     repo = "jitai";
-    version = "0.2.5";
-    hash = "sha256-E9NJIUr7FFOfUWj0R7NNXWCYuxQB8xMJQVgjqrN9E5E=";
+    version = "0.4.0";
+    hash = "sha256-conEp4NoxJ0lh2MxtQmyncEGni5w7FgyUrCoHcMZ1Fs=";
   };
   jmdict-popup-dictionary = {
     owner = "hata-suriiken";
@@ -29258,8 +29366,8 @@
   jpeg-xl = {
     owner = "jackskip22";
     repo = "rapier-plugins";
-    version = "1.3.5";
-    hash = "sha256-Z5VLStw91Jd0MMMKzNB6Cul9HA2XGGVz7+WXFd7dWhc=";
+    version = "1.5.1";
+    hash = "sha256-zmAOwFFd8ILHZ55z9o/qCbQptBXbpxrlNf4fXGEid6U=";
   };
   js-engine = {
     owner = "mprojectscode";
@@ -29432,8 +29540,8 @@
   just-simple-slides = {
     owner = "davidhurtadoai";
     repo = "just-simple-slides";
-    version = "0.2.11";
-    hash = "sha256-FRQHk3qU1f0qd92df6ude+tCWakckKR5Lz/+gOtSSfs=";
+    version = "0.6.0";
+    hash = "sha256-huTW0i3uCuIYcymHALWdM8RK6ItTMfNU/zemdPBtMyM=";
   };
   just-simple-teleprompter = {
     owner = "davidhurtadoai";
@@ -29660,8 +29768,8 @@
   kanban-extended = {
     owner = "yzforge";
     repo = "kanban-extended";
-    version = "1.0.4";
-    hash = "sha256-ME1YyS9NzX57XyWMTXPRbUQFuhLuJzIouXsPL1fA7eA=";
+    version = "1.1.0";
+    hash = "sha256-7iKJzA9lenE/Gk+7BVkH35jhksZb33SzufmZB7c+Vc0=";
   };
   kanban-level-up = {
     owner = "jakobeilts";
@@ -29792,8 +29900,8 @@
   karpathywiki = {
     owner = "gd4ai";
     repo = "obsidian-llm-wiki";
-    version = "1.34.0";
-    hash = "sha256-EMXxeq55kE5x7rheIpNP99rMYIqQ6Txa9dEXkeJItIw=";
+    version = "1.34.1";
+    hash = "sha256-IEFFVTEi3YuD98NlnLt+/wrU3SC+dz/wHwMuGZrJ+D8=";
   };
   kasten = {
     owner = "remyshift";
@@ -30272,8 +30380,8 @@
   knowledge-graph-smoke = {
     owner = "xidianhush";
     repo = "knowledge-graph-obsidian-plugin";
-    version = "1.0.8";
-    hash = "sha256-+PkMa9eFOLxZ4BgLAdyztEtfosWe/jzgV6CqJWvgR8o=";
+    version = "1.1.0";
+    hash = "sha256-afwVjADTbeN25cpAuZnhdArMPLRBJXP//KoylTYyCVs=";
   };
   knowledge-heatmap = {
     owner = "alex3l3t33";
@@ -30374,8 +30482,8 @@
   koda-agent = {
     owner = "johannes-kaindl";
     repo = "koda-agent";
-    version = "0.47.0";
-    hash = "sha256-MMNg0T5LkEZagfxCn8iL3lnuppn2ejzbAAw2TTIU2zM=";
+    version = "0.47.1";
+    hash = "sha256-XTIFLUF3NKyspjVSfsQ/1fw7jPMA1Pe/tWt+fT/08xI=";
   };
   kodex-o = {
     owner = "gmleuning";
@@ -30434,8 +30542,8 @@
   kordoc-transform = {
     owner = "everydaymind";
     repo = "obsidian-kordoc-transform";
-    version = "4.25.77";
-    hash = "sha256-Hwb2blo+9Qh61xhUAVGKaK1sQDXfUG3H8ScK0ym1bMA=";
+    version = "4.25.78";
+    hash = "sha256-/zhUJQmeDVvPGRea9tbqowUGYKT3XSGcPaPkHZoxbz4=";
   };
   koreader-highlights-importer = {
     owner = "t5k6";
@@ -30478,6 +30586,12 @@
     repo = "obsidian-korean-spellchecker";
     version = "1.10.1";
     hash = "sha256-ZOBmnLLFQtjxLum9ncVXWFDprO43Im05BtkEf3mqo0o=";
+  };
+  kotaracal = {
+    owner = "little-by";
+    repo = "obsidian-kotaracal";
+    version = "0.10.0";
+    hash = "sha256-qCwl9QHu429+QdwVk/uWbc4vH98CuVJQq60QZrXhG34=";
   };
   kotoba-insert = {
     owner = "fabsamson";
@@ -30524,8 +30638,8 @@
   kuro-gamification = {
     owner = "johannes-kaindl";
     repo = "kuro-gamification";
-    version = "1.27.0";
-    hash = "sha256-HV/VThhU/gn+FKEuOp+y1mYNR3HxdSmf6qqQMyUm86s=";
+    version = "1.27.1";
+    hash = "sha256-kbs9wFCG9ee8DZ+d5ndR32cq9ki4cJzstfXFqnRpEfo=";
   };
   kuroai = {
     owner = "kurotsuki-studio";
@@ -30590,8 +30704,8 @@
   lacan-translation-helper = {
     owner = "kotoba-rin";
     repo = "LCTPlugin";
-    version = "0.2.9";
-    hash = "sha256-nuNe9oOTj4wwAzruf1+ipz7+cgxVckqClmj2wmq/0Co=";
+    version = "0.2.10";
+    hash = "sha256-0KFLA9S+aAfJMqDYWYU43wqNkAA0JTQkNwVQzHX+Na8=";
   };
   lacewing = {
     owner = "mohamm-ad";
@@ -30650,8 +30764,8 @@
   language-injector = {
     owner = "sunmagicshow";
     repo = "obsidian-language-injector";
-    version = "1.0.0";
-    hash = "sha256-tXlunJRjp5ZadApKgyUj5vx2oEFisPEzQSim9QIRWCM=";
+    version = "1.0.1";
+    hash = "sha256-OoxHk6jd5ZJbZYU/dep94bvPq7z48L3Rjn8oeD8DbNg=";
   };
   language-leaf = {
     owner = "cynthia2023xy";
@@ -30862,6 +30976,12 @@
     repo = "latex-autocomplete";
     version = "1.1.2";
     hash = "sha256-WCcftrgupOYCkz5gQvxRmPdSRw/WYlOUwkcy+3jc6cY=";
+  };
+  latex-autofill = {
+    owner = "yikhan519";
+    repo = "latex-autofill";
+    version = "1.2.0";
+    hash = "sha256-5Bucu9wjuyDZiTjsekZmgk4d/90dLEhdW0SZZmumLx8=";
   };
   latex-bridge = {
     owner = "tokarievnikitas";
@@ -31544,8 +31664,8 @@
   lhak-pokedex = {
     owner = "lhak1341";
     repo = "obsidian-pokedex";
-    version = "0.4.0";
-    hash = "sha256-3ALpyCP9oTXcyKnPcfheqT8Crg7mBz3j4paNxoliqSY=";
+    version = "0.5.0";
+    hash = "sha256-TT0Yfla0/1Y4r9dmbmY5EECIzr0iqZmgGz+OWw9w38s=";
   };
   liber-music-player = {
     owner = "sudh29";
@@ -31709,6 +31829,12 @@
     version = "0.1.0";
     hash = "sha256-r4S3kjm/OOos363s6Gbrv+7kYlJHCtBhUuBKb1zL6lE=";
   };
+  light-board = {
+    owner = "rockdork";
+    repo = "light-board";
+    version = "0.1.1";
+    hash = "sha256-femEVg6Fm1bBbgbRcLPOaQAD4CkUOcle3iJr6G3fZ64=";
+  };
   light-mindmap = {
     owner = "ninglg";
     repo = "light-mindmap";
@@ -31796,8 +31922,8 @@
   line-actions = {
     owner = "ichris007";
     repo = "line-actions";
-    version = "0.6.0";
-    hash = "sha256-8ukP4u/uLeQUjYPWBiYEzgvWrI5/iHzZQozDTTyK0Q0=";
+    version = "0.6.1";
+    hash = "sha256-oOInN+GkYrihqlQu5b++DZtdUqB5BHnxI9uhJrccKIA=";
   };
   line-arrange = {
     owner = "chitwan27";
@@ -31850,8 +31976,8 @@
   line-marks = {
     owner = "namikaze-40p";
     repo = "obsidian-line-marks";
-    version = "0.2.2";
-    hash = "sha256-U4gynGvTLuccMTqXsExmCbgBfunonGTPsNTPJwJeIE8=";
+    version = "0.2.3";
+    hash = "sha256-Zrqu7CyF+giKZKxKcJpuU5eBR1Sw6MGkO6sdMsiY3/0=";
   };
   line-mover = {
     owner = "loulan23253";
@@ -31952,8 +32078,8 @@
   lingotuner = {
     owner = "johannes-kaindl";
     repo = "lingotuner";
-    version = "0.21.1";
-    hash = "sha256-4guBK4TSdxu4xzdEAr52Mj2MFLHNwqp40evJi7D2hYg=";
+    version = "0.21.2";
+    hash = "sha256-zwWfJsEZrfP1a6/vksU30Gzrm5UZ7/kyhXp9LjZKLRc=";
   };
   lingua-study = {
     owner = "obsidianrelay";
@@ -32204,8 +32330,8 @@
   link-trace = {
     owner = "tcyeee";
     repo = "obsidian-link-trace";
-    version = "0.1.28";
-    hash = "sha256-baYePeeLTXMuzeFMLPQjHrIfHROJvfnR2Bcy3LYtp2s=";
+    version = "0.2.1";
+    hash = "sha256-QzX8jSo5cmo3339yWxE9bm2WF90jmOT5kT3upjrv4Eg=";
   };
   link-tree = {
     owner = "j-palindrome";
@@ -32410,6 +32536,12 @@
     repo = "linvau-obsidian";
     version = "0.14.3";
     hash = "sha256-h95X30ght+lkurq8W9TR412a2hsGoRj1z5oPjmNpHRs=";
+  };
+  linxshot = {
+    owner = "arvin-chengzi";
+    repo = "linxshot-obsidian";
+    version = "0.3.3";
+    hash = "sha256-SZ06qGGOFuJd+xNYnZ1j5V4d0GF++2dxOMt5zpgrD6s=";
   };
   liquid-templates = {
     owner = "oeN";
@@ -32852,8 +32984,8 @@
   llm-endpoint-manager = {
     owner = "johannes-kaindl";
     repo = "llm-endpoint-manager";
-    version = "0.15.1";
-    hash = "sha256-4zARCep+AcAfGlXhjckIyKYDHhZS8Gv0TGvOLJqM7fk=";
+    version = "0.16.0";
+    hash = "sha256-jLVaVrnZD44xa/Lo3F1haH8iH2+t/ctXWcszGC3uOEY=";
   };
   llm-hub = {
     owner = "takeshy";
@@ -33080,8 +33212,8 @@
   local-harness = {
     owner = "liankang0";
     repo = "obsidian-agent";
-    version = "0.4.2";
-    hash = "sha256-MX5riPRxLnNZ+p8PhJIMg1PnBdf9SO8EfB4DYo+o68g=";
+    version = "0.4.4";
+    hash = "sha256-TbUpHSdEhJYWyvpc7Npfmg2hGgl9F4RV0dzTom5JlKQ=";
   };
   local-history = {
     owner = "toki1703";
@@ -33104,8 +33236,8 @@
   local-image-compress = {
     owner = "haperone";
     repo = "local-image-compress";
-    version = "1.1.1";
-    hash = "sha256-0cgM7RiNTFRyG9NxZ/hk1sMWDxZu/+mnSpCQ//7Hivo=";
+    version = "1.1.2";
+    hash = "sha256-4ylyNhNnkqyD2kGs22MMFRp+ss9efMbyZU77zU7sTU4=";
   };
   local-image-generator = {
     owner = "johannes-kaindl";
@@ -33152,8 +33284,8 @@
   local-meeting = {
     owner = "organic4597";
     repo = "obsidian-local-meeting";
-    version = "0.21.1";
-    hash = "sha256-rudUQmHErjO1YTBORdLwPHxjrg3MOgYJIWsqJ5a/R9Y=";
+    version = "0.22.0";
+    hash = "sha256-iLF6ToUTLbcQjGmuz0hPQFsc95iRNroGUzMM9L9FcQE=";
   };
   local-meeting-notes = {
     owner = "jmshinhwa";
@@ -33446,8 +33578,8 @@
   logic-tree = {
     owner = "jenishcross-max";
     repo = "obsidian-logic-tree";
-    version = "3.0.1";
-    hash = "sha256-PDXvqyOFc4Lr7GqPO46xlFVG6elMKxzI1UY6c5p2PgA=";
+    version = "4.1.0";
+    hash = "sha256-6hzIOFjKhA5VCMSDz6NmHlL3SNtKU83TBELPDnjXLAA=";
   };
   logically = {
     owner = "afforai";
@@ -33578,14 +33710,14 @@
   loom-personal = {
     owner = "bigmamachocolate";
     repo = "loom-scroll";
-    version = "1.0.3";
-    hash = "sha256-FPDlzU5aFYiUbWAaHAv7Cn3xY085xP3nkMN+ltL1fQs=";
+    version = "1.0.4";
+    hash = "sha256-Iz/t84awVS9OD6BSPTu4KrH8e6aWKkVnWxs1K7vtjZU=";
   };
   loose-ends = {
     owner = "jorritvanderheide";
     repo = "obsidian-loose-ends";
-    version = "2.1.0";
-    hash = "sha256-xzl2fIQ3Rpq5HLGpINBChmRF87Y0SfQFY0paa8X2HDs=";
+    version = "2.3.0";
+    hash = "sha256-MpTKX5YS0reeBBCSalcbkiF6cRC8IrLQtTNp5HkIHJg=";
   };
   loose-json = {
     owner = "cynthia2023xy";
@@ -33764,8 +33896,8 @@
   lumina = {
     owner = "lumina-apps";
     repo = "obsidian-lumina";
-    version = "1.6.4";
-    hash = "sha256-J/oBs9ZF4nl7PFx+S4ZINavOkX5nnk1U6NVWxZ/OfRI=";
+    version = "1.6.5";
+    hash = "sha256-GmagGR35+6pICFOzpWNwn4jizgnnzzNE+oJ0pAQHTGI=";
   };
   lumina-gallery = {
     owner = "infinition";
@@ -33812,8 +33944,8 @@
   lyx-like-math = {
     owner = "omercooper";
     repo = "lyx-like-math";
-    version = "0.1.4";
-    hash = "sha256-vfRoqnlAyNSyovHDhjBXDrfU/jHh+dllo8JYXYaoftY=";
+    version = "0.1.5";
+    hash = "sha256-HQFPpJOXBW81EujsKjb3LLTcOguH6kOirsYXT+AF3JU=";
   };
   m-ai-remote-reader = {
     owner = "migwajang-wq";
@@ -33986,8 +34118,8 @@
   mailstone = {
     owner = "johannes-kaindl";
     repo = "mailstone";
-    version = "0.23.0";
-    hash = "sha256-s+gXQ4uGt84JJHhKwaNc87VlN7ZnA1RIDDM7OA5PYJc=";
+    version = "0.23.1";
+    hash = "sha256-TfM3P1wvPgfrVIa3S1zBp9ZtlZInVsHg20L9XQuAp+U=";
   };
   main-pane = {
     owner = "arasan95";
@@ -34036,12 +34168,6 @@
     repo = "makespdf-obsidian-plugin";
     version = "1.4.0";
     hash = "sha256-QCouo1QydVN3QVkzbu/98yeatlsshHJseLKkHAVtTxY=";
-  };
-  mamekeynote = {
-    owner = "mamekokwai";
-    repo = "MameKeyNote";
-    version = "0.2.4";
-    hash = "sha256-t3OOGIdcOHBw9CF0lNug35Lr//3OaBjbZP9ATYBl4wA=";
   };
   manabi = {
     owner = "mmomm-org";
@@ -34232,8 +34358,8 @@
   mapsmith = {
     owner = "wickedcreativesystems";
     repo = "mapsmith";
-    version = "0.13.0";
-    hash = "sha256-sVL9vsGvY2apOr/aDlFaNaoIR5iYNtDEcMl5/CB/sEQ=";
+    version = "0.13.2";
+    hash = "sha256-ZV/SfplJUXJOI7gz75ivGP3HXJrlTSlp/VhH2Iprdh4=";
   };
   mapwise = {
     owner = "formchime";
@@ -34520,8 +34646,8 @@
   markdown-memos = {
     owner = "tyh-art";
     repo = "markdown-memos";
-    version = "1.0.6";
-    hash = "sha256-xvAqwOObfc7UCfKsEWoOoU5evloWhVD+ui9nvf41Wys=";
+    version = "1.0.12";
+    hash = "sha256-Xtf6xlkbfx56zaRHmYaKEwobBz43Y2k1/U0lkFkAJ7I=";
   };
   markdown-mind-map = {
     owner = "studio-komplex";
@@ -34712,8 +34838,8 @@
   marker-highlighter = {
     owner = "perisage";
     repo = "obsidian-marker-highlighter";
-    version = "1.14.2";
-    hash = "sha256-xiWyvrt77mfJVxDdtUMF10aHouTgIIMucOJIfOVR4n4=";
+    version = "1.15.1";
+    hash = "sha256-nmCGVf+dn961KtMi8KcTrxIKIyP5zPzem+mLgVnK//I=";
   };
   market-zh = {
     owner = "serena-sheng";
@@ -35030,8 +35156,8 @@
   math-inline = {
     owner = "extrodash";
     repo = "math-inline";
-    version = "0.2.1";
-    hash = "sha256-2fQ44eROLi2Ft18avUnNRGSVD1qhVPAVAnVEHedbcJU=";
+    version = "0.2.2";
+    hash = "sha256-qejTuzPgp8wz4nlFsTzg8s+lF+9Axc4uqN8mjuhveVg=";
   };
   math-mirror = {
     owner = "gatongone";
@@ -35096,8 +35222,8 @@
   mathlive = {
     owner = "danzilberdan";
     repo = "obsidian-mathlive";
-    version = "2.10.0";
-    hash = "sha256-TM8YqzU+z1srmiTe3i1HVXc9F04X8XoN4gEX0Ium4ik=";
+    version = "2.11.0";
+    hash = "sha256-PVAfVfR+QYtSviWvRGMxtdrLJ5dE6vh4bdRcUMnn01k=";
   };
   mathlive-in-editor-mode = {
     owner = "mizarzh";
@@ -35164,6 +35290,12 @@
     repo = "obsidian-mblog";
     version = "1.0.0";
     hash = "sha256-gs062rH1rbbC3jDbcuQr6NQEJDkNToY2dcl+C7o1Daw=";
+  };
+  mcp-bridge = {
+    owner = "hardes11";
+    repo = "obsidian-mcp";
+    version = "0.1.0";
+    hash = "sha256-B67EjViiGHl2sqcEeqzDLHzeREAR8421XBk0y14OfKY=";
   };
   mcp-notes-tools = {
     owner = "msnp1381";
@@ -35309,12 +35441,6 @@
     version = "2.1.0";
     hash = "sha256-Y1b2Uz/Eq1QlZaRJXtyFXu/KxWD7ED+32vay7r9wtlo=";
   };
-  md-study-engine = {
-    owner = "kenanwienberg";
-    repo = "obsidian-md-study-engine";
-    version = "0.4.0";
-    hash = "sha256-7KlGyBi4yY44hVj0TTchNhp+pUxv+NaDJNU0F3c98Go=";
-  };
   md-table-checkboxes = {
     owner = "egor-urban";
     repo = "Table-Checkboxes";
@@ -35348,8 +35474,8 @@
   md-to-hwpx = {
     owner = "everydaymind";
     repo = "obsidian-hwpx-exporter";
-    version = "0.9.30";
-    hash = "sha256-fR5S7p7/iJIUZna7Agyr3wZ5wRvggCKlTtqx9soNZNo=";
+    version = "0.9.31";
+    hash = "sha256-DOj3fAfaBGGreVrB+E+18r/iS475QBYPr2ZYmXY62kY=";
   };
   md-to-json = {
     owner = "meghan-lendhe";
@@ -35582,8 +35708,8 @@
   media-engine = {
     owner = "whoisyonaa";
     repo = "media-engine";
-    version = "1.2.1";
-    hash = "sha256-A0obsgo4BHaThNDgXCxLRL/OUc+DnMA+lGwCH/ijR1Q=";
+    version = "1.2.3";
+    hash = "sha256-pt9l68qcqzHB3WqczD+xgnDIDzySjWMJxPMftC9nycE=";
   };
   media-extended = {
     owner = "aidenlx";
@@ -35668,6 +35794,12 @@
     repo = "media-offload";
     version = "1.0.2";
     hash = "sha256-J5OXOIK2uA0BXmUv/3eOnpMChIDEIno/w0sHRVIejGc=";
+  };
+  media-publish = {
+    owner = "larryxu001";
+    repo = "post-publish";
+    version = "0.1.3";
+    hash = "sha256-uhI7QNh0QyiUbcoFhTsB6Gkc9HKTstSfiwjnA4MkYb4=";
   };
   media-quick-edit = {
     owner = "hemashishi12";
@@ -36032,8 +36164,8 @@
   memos-notes-sync = {
     owner = "stack-brain";
     repo = "obsidian-memos-notes-sync";
-    version = "2.1.5";
-    hash = "sha256-jwQJLrcOsEOhLyaVHUB8Sb3vIY+a9xYv1H5zYY53q5w=";
+    version = "2.2.0";
+    hash = "sha256-Cq8buiMBmT8uQwU6ttwNj+BUZipRRODDo6+JDVsET+M=";
   };
   memos-plus = {
     owner = "nocodeuse-dev";
@@ -36188,8 +36320,8 @@
   mermaid-beauty = {
     owner = "thechildinus";
     repo = "mermaid-beauty";
-    version = "1.5.2";
-    hash = "sha256-NoUfT7dkJgXP4NNMACa0WGqjs5GnWPty8jjjoDGGoH0=";
+    version = "1.6.0";
+    hash = "sha256-/p8Jt/dc7G61VFf4SAvnHw1r+jW1eYTgguAoU1qcPqI=";
   };
   mermaid-block-to-image = {
     owner = "jcmexdev";
@@ -36404,8 +36536,8 @@
   mermaid-scribe = {
     owner = "kulei007";
     repo = "obsidian-mermaid-scribe";
-    version = "0.0.35";
-    hash = "sha256-7o+XYNwuiwkCTdS33OxmDlzBI9/fX1G1rVcbDbmOXJU=";
+    version = "0.0.36";
+    hash = "sha256-hlgSpDRTnQLzMqxy4d32IkmYH50OpW5jB8QCJ7kX38s=";
   };
   mermaid-spacing = {
     owner = "isayagit";
@@ -36536,8 +36668,8 @@
   metaedit = {
     owner = "chhoumann";
     repo = "MetaEdit";
-    version = "1.12.0";
-    hash = "sha256-81H4bzcNoUOMxyCgZyMqOpcrcLaG+Gi9zzhbUQX/YzI=";
+    version = "1.12.1";
+    hash = "sha256-mcrQOanZGUPc22w+bk318LoYn62Xvsrw6Qt3k8zyQMs=";
   };
   metafetch = {
     owner = "lossless-group";
@@ -36614,8 +36746,8 @@
   mica = {
     owner = "devguyrash";
     repo = "mica";
-    version = "0.3.2";
-    hash = "sha256-m39Zmh20smEhiqlmWan2RUGaYxluNmLB0uN8Jecyy/Q=";
+    version = "0.4.3";
+    hash = "sha256-abNxDVaWt4woB1pqBFqsBU8G+LMBywv6itksOboQyVA=";
   };
   mica-webp-optimizer = {
     owner = "tutivsoft-com";
@@ -36731,11 +36863,17 @@
     version = "0.1.3";
     hash = "sha256-I0QHlbaI93UJVNVXjScfHOpGXW7keObBGO17S07LJOw=";
   };
+  mind-map-embed = {
+    owner = "automaton-revenue";
+    repo = "mind-map-embed";
+    version = "1.0.1";
+    hash = "sha256-sqXmPTD/yfgdBj+dYXiYsuihCvfGwZkUzbCMqNrXEcA=";
+  };
   mind-outline = {
     owner = "rockdork";
     repo = "mind-outline";
-    version = "0.2.58";
-    hash = "sha256-6/40PgHzymTGCnfapMf+h59MaiLsCXQOJaRJe5z53U8=";
+    version = "0.3.1";
+    hash = "sha256-Kxok8cdLlonCUwzv0f3ZfsJGuqGcHO0cq0PaqBqTzIM=";
   };
   mind-tree = {
     owner = "wucy-personal";
@@ -36790,6 +36928,12 @@
     repo = "obsidian-mindful-focus";
     version = "2.0.1";
     hash = "sha256-tRJnwFwpAg0amVlT1tibZ1SOCoabLYehzawISuBjBfk=";
+  };
+  mindgraph = {
+    owner = "shuruheel";
+    repo = "mindgraph-obsidian";
+    version = "0.2.2";
+    hash = "sha256-llDNMW5JX3t8vWhcRYUPJyHY8Zu1FgmHSZWMN2mPsoM=";
   };
   mindmap = {
     owner = "onecalmcloud";
@@ -36938,8 +37082,8 @@
   mini-world-map = {
     owner = "miro0o";
     repo = "miniWorldMap";
-    version = "0.5.2";
-    hash = "sha256-sDCsOACBypOPZOm8S/URSMFMdbj8xzwup7rnaAbz3nc=";
+    version = "0.5.4";
+    hash = "sha256-7Ve7aWfpHBHgdrxzJ+adlmtNYKJy5jf1PpeUhYcnzOw=";
   };
   minidoro = {
     owner = "ShaktiSampadSwain";
@@ -36980,8 +37124,8 @@
   minimalism-ui = {
     owner = "tcyeee";
     repo = "obsidian-minimalism-ui";
-    version = "1.3.34";
-    hash = "sha256-Nax53LWxYA1IqfME18B0QkTK0swbfMQiqIHnbeZ+q2Y=";
+    version = "1.3.35";
+    hash = "sha256-/Qt/YYAGAx61n/I+2cKqNfENOstQv391xEKIID7gBJw=";
   };
   minimap = {
     owner = "YairSegel";
@@ -37253,6 +37397,12 @@
     version = "1.0.2";
     hash = "sha256-zlk4hcbWLzcZG6+wWO4E74m163JyZ/fTVoj9aLkY4Gk=";
   };
+  mobile-tab-switch = {
+    owner = "dnarts";
+    repo = "mobile-tab-switch";
+    version = "1.1.0";
+    hash = "sha256-tllPpwTwK80erCmOz2bivqS6F0AxeHG/AJC2DcH8MiA=";
+  };
   mobile-toolbar-utilities = {
     owner = "buckleyresearchltd";
     repo = "obsidian-mobile-toolbar-utilities";
@@ -37418,8 +37568,8 @@
   molbio = {
     owner = "jvogan";
     repo = "obsidian-molbio";
-    version = "0.1.4";
-    hash = "sha256-KuhI+0j9txmU5n04X+Vi5HRKnb5NXM3dE5SxLMsTQoU=";
+    version = "0.1.5";
+    hash = "sha256-ckAziTESbHxQ0ysRqVx2MYeJtuWjsxO2rreLiPC/PGE=";
   };
   molren = {
     owner = "quiachonj";
@@ -38072,8 +38222,8 @@
   multi-window = {
     owner = "drivera0";
     repo = "obsidian-multi-window";
-    version = "0.7.1";
-    hash = "sha256-+qJkDhNh6mOYTV9E1AROvQVrAzxHcXxQZHnM2dbl8Ak=";
+    version = "0.22.0";
+    hash = "sha256-VfWt6aOv/VaHPWoi6jBtLyZjVvr1IT7fuUAgvRT08j0=";
   };
   multidim-virtual-folders = {
     owner = "arislan-x";
@@ -38210,8 +38360,8 @@
   music-practice = {
     owner = "dsebastien";
     repo = "obsidian-music-practice";
-    version = "0.30.2";
-    hash = "sha256-xs5gZvLVNGUcfXItdvU9hk6rvMrK/44LvJBV77ilxqk=";
+    version = "0.31.1";
+    hash = "sha256-5ebHyi8JgBibOXe+qdkuxupP73Uhb6KNaSQ638XZ1QE=";
   };
   music-search = {
     owner = "gfontenot";
@@ -38386,6 +38536,12 @@
     repo = "mycel";
     version = "1.1.1";
     hash = "sha256-EavncLf4d9J0Qf9i5Q2MhwlaIi6l8XeU5CHXU/aIwUI=";
+  };
+  mycrypt = {
+    owner = "zhiyzheng";
+    repo = "MyCrypt";
+    version = "1.5.2";
+    hash = "sha256-VOTVvJcaeOYJacl7RZs+yeM/OhwA+RMmaVZ9hwBO1EQ=";
   };
   myhistory = {
     owner = "henriquemanduca";
@@ -38578,12 +38734,6 @@
     repo = "obsidian-native-file-copy";
     version = "0.1.0";
     hash = "sha256-NIUsXkhLr+/5z+ghAPMrQpdoEL550DYI+7sVmSB9Mec=";
-  };
-  native-file-drag = {
-    owner = "crisxuan";
-    repo = "native-file-drag";
-    version = "0.3.0";
-    hash = "sha256-3LLIpOnFe242z2r8W7F5WQN+XIm3s4y5e9e+1GWAYd0=";
   };
   native-git-bridge = {
     owner = "maxkalem";
@@ -39218,8 +39368,8 @@
   nextcloud-sync = {
     owner = "siosig";
     repo = "obsidian-nextcloudsync";
-    version = "1.0.19";
-    hash = "sha256-k8bXhfCv8l+7DD+geUcAqhyFDuXxFuwgehyyfVS0pr0=";
+    version = "1.0.20";
+    hash = "sha256-XWoBdNUTyNQfN8GzXPghyistKnag+4k0YU1K0oSxS04=";
   };
   nextcloud-sync-yanc = {
     owner = "yanqingwang";
@@ -39512,8 +39662,8 @@
   nodra = {
     owner = "tomaquet18";
     repo = "nodra-obsidian";
-    version = "0.8.7";
-    hash = "sha256-xKwPc/48xeUrVj8oX1LcWaFQsnOUU2Rk7CppggtGkcU=";
+    version = "0.8.8";
+    hash = "sha256-TAGBGPbJdhO/zNhCiXu9CSiCuNHBqgnebsfgQI+EpIs=";
   };
   nodte-translator = {
     owner = "nodevcg";
@@ -39776,8 +39926,8 @@
   note-cli = {
     owner = "matthew-pot";
     repo = "neurodian";
-    version = "2.68.0";
-    hash = "sha256-70FXEAAEHBQpiMMELYLlm8A6nGiYZJfLUEl71oxvHVE=";
+    version = "2.69.1";
+    hash = "sha256-hrTQhjXv2oOWOqs7AK0JLpRevf8M9zjYRHFVJLyDdzM=";
   };
   note-codes = {
     owner = "SilverEzhik";
@@ -39992,8 +40142,8 @@
   note-modules = {
     owner = "n1and";
     repo = "obsidian-note-modules";
-    version = "0.1.9";
-    hash = "sha256-T+Aw6krxHoOlJ2Nej8wILwozcZaQ/mz+jHBs14oZKFs=";
+    version = "0.1.10";
+    hash = "sha256-7fUVQZ+BpDaEI16L7i1CT3xi5x+jyrvXmgAZgncI3No=";
   };
   note-mover-rules = {
     owner = "perezamadorluisenrique-gif";
@@ -40376,8 +40526,8 @@
   note-versions = {
     owner = "montecristo20205";
     repo = "note-versions";
-    version = "0.1.1";
-    hash = "sha256-gb7mtd8jT69slh8dFi7Lzgm1bnb5eibSmFvF3h4Z0E4=";
+    version = "0.2.0";
+    hash = "sha256-m9d4SvL2SoF7UKnEN9FGwdJjdhZn5ACWX6Oiy+lPEV0=";
   };
   note-village = {
     owner = "dsebastien";
@@ -40532,8 +40682,8 @@
   notelibrary-kb-sync = {
     owner = "finfantasyx";
     repo = "notelibrary-kb-sync";
-    version = "1.0.1";
-    hash = "sha256-FeQ8pJH+Ma/aGEchj9+1daN/55pMzDnReuGVGBNzTGg=";
+    version = "1.0.2";
+    hash = "sha256-I2ckrvmiHKmXN5kM8oSr/RX+w6BPxX7isiOgj1f+hpw=";
   };
   noteline = {
     owner = "andrey-torlopov";
@@ -40718,8 +40868,8 @@
   notetweet = {
     owner = "chhoumann";
     repo = "notetweet_obsidian";
-    version = "0.8.0";
-    hash = "sha256-gmT8w3b+mIpZasPOCQTc3ESf/iz/GXhYLckGXzDsn6g=";
+    version = "0.8.1";
+    hash = "sha256-fZaRDIGtuGEwp6WCCZ7HkhNQH3MvnDdjRZoeBRqBwaM=";
   };
   notewise-ai = {
     owner = "wangmikuwang";
@@ -40814,8 +40964,8 @@
   notion-style-bullets = {
     owner = "09cd";
     repo = "notion-style-bullets";
-    version = "1.0.1";
-    hash = "sha256-oTieGBda/obvMeuiQ04SvoUWL8gLRJFc68mUbyW6ujE=";
+    version = "1.0.6";
+    hash = "sha256-sELS/3io3tF55bdXdYCxnrT1YBxDtI65y/FsuG9VPb4=";
   };
   notion-suite = {
     owner = "navysum";
@@ -41552,8 +41702,8 @@
   obsidian-bible-reference = {
     owner = "tim-hub";
     repo = "obsidian-bible-reference";
-    version = "26.11.30";
-    hash = "sha256-uRUmSL90ocdzu+Ch49I4PU+djDLC3kgvEHL85nqAnM8=";
+    version = "26.12.17";
+    hash = "sha256-Zt7W3r9rfTYDqdAlZJGhINU/R0bsMhXtSS2gepeHwW8=";
   };
   obsidian-binary-file-manager-plugin = {
     owner = "qawatake";
@@ -41756,8 +41906,8 @@
   obsidian-custom-attachment-location = {
     owner = "mnaoumov";
     repo = "obsidian-custom-attachment-location";
-    version = "17.6.0";
-    hash = "sha256-ZIJjtb2bqIeqk8uNSJyV9dRS8TanmkTpx0e8/BX00bg=";
+    version = "17.6.1";
+    hash = "sha256-g+e7rC6VFPLcAikcZr29JjTP0KUXWz97eWHAD66FAkk=";
   };
   obsidian-custom-file-extensions-plugin = {
     owner = "MeepTech";
@@ -42111,8 +42261,8 @@
   obsidian-git = {
     owner = "vinzent03";
     repo = "obsidian-git";
-    version = "2.44.0";
-    hash = "sha256-VRwcEsTow4mrErf3KdeE53j5PRoeoRf8fV9lX8zkieo=";
+    version = "2.45.0";
+    hash = "sha256-si8xeS4GddxDfnqNhxG1p65sNCYk/ApdUNL/tyTJiiU=";
   };
   obsidian-gitlab-issues = {
     owner = "benr77";
@@ -42345,8 +42495,8 @@
   obsidian-jira-issue = {
     owner = "obsidian-jira-plugin";
     repo = "obsidian-jira-issue";
-    version = "2.4.0";
-    hash = "sha256-L86EXVuqKoazOr08N0ryxShGgvOzGxLBoYoxPSzcQ4Q=";
+    version = "2.4.1";
+    hash = "sha256-mCdESHGI8xUsTGyUb0B4Jf6v5Q1t8jiGe6SWauKGHxQ=";
   };
   obsidian-journey-plugin = {
     owner = "akaalias";
@@ -42591,8 +42741,8 @@
   obsidian-memos = {
     owner = "quorafind";
     repo = "Obsidian-Thino";
-    version = "3.3.2";
-    hash = "sha256-jVNzmVaQVLB9jQSCHaF1YUmqVmU29ZntfK+Fr/IOwNo=";
+    version = "4.0.2";
+    hash = "sha256-XRcvkwV+nAiJxIo4oP4JqrZ9YCgOiC4oJqjmJCSkPpE=";
   };
   obsidian-meta-bind-plugin = {
     owner = "mprojectscode";
@@ -42729,8 +42879,8 @@
   obsidian-outliner = {
     owner = "vslinko";
     repo = "obsidian-outliner";
-    version = "4.16.3";
-    hash = "sha256-ojiLcK0NK7kGRHJ00lsTPmwkA1JgUiYWFgzU+/u5hXE=";
+    version = "4.16.4";
+    hash = "sha256-HaF3pp8ejg+RDKv8TpJZR4zKAZM9fBwlWb1vjz24dWY=";
   };
   obsidian-overdue = {
     owner = "parente";
@@ -43497,8 +43647,8 @@
   obsidian-view-mode-by-frontmatter = {
     owner = "bwydoogh";
     repo = "obsidian-force-view-mode-of-note";
-    version = "1.3.0";
-    hash = "sha256-egSGiTSapbIP4M8qc4ssjNyQ9KYw9H3/4Kx0rRx325I=";
+    version = "1.4.0";
+    hash = "sha256-5aOBK/LU4nJsE0reaKLmfn+hcECyFXheDfKpEcA5LBw=";
   };
   obsidian-vim-multibyte-char-search = {
     owner = "anselmwang";
@@ -43725,8 +43875,8 @@
   obsyncian = {
     owner = "aabulkhairov";
     repo = "obsyncian";
-    version = "1.0.51";
-    hash = "sha256-q454bdvC2rbm24O9YpEw+rMLe4Y0gjShJcnMDMW6tO0=";
+    version = "1.0.53";
+    hash = "sha256-Op1Mj/whk6NCPG/lI1NAIW7wwZ9sO15I+03jpgLDBJY=";
   };
   obtion = {
     owner = "hakubisual";
@@ -44046,6 +44196,12 @@
     version = "0.1.2";
     hash = "sha256-1WZSO/OgPDs31xjRH92jyaI0nJVy8IsRxkilCRkpgIQ=";
   };
+  omni-gitdrive-sync = {
+    owner = "rajuwaghmare92";
+    repo = "omnisync";
+    version = "1.0.7";
+    hash = "sha256-d+3IxfPewNuuaJJmAYBkh/MnBKMCMCg/kX+hF6SkKFI=";
+  };
   omni-infobox = {
     owner = "omni-gh549";
     repo = "obsidian-infobox";
@@ -44181,8 +44337,8 @@
   onednd-character-sheet = {
     owner = "majsnic";
     repo = "OneDnD-Character-sheet";
-    version = "1.12.1";
-    hash = "sha256-vtieIuXViBH6n2P5pfUhhcxinLMTlLXWYyjgTCCd1MM=";
+    version = "1.13.0";
+    hash = "sha256-SwScv4TuKSOoH3BbcmH8Ifuqkh8GXPWO3CdpowOd0Fs=";
   };
   onedrive-bidirectional-sync = {
     owner = "naipi11";
@@ -44202,6 +44358,12 @@
     version = "2.2.0";
     hash = "sha256-qRedC1qbj8bE3xBOkCzaXeg6ipMu8owNUt+gu+mmplU=";
   };
+  onedrive-vault-sync = {
+    owner = "myplugin";
+    repo = "obsidian-onedrive-sync";
+    version = "0.6.34";
+    hash = "sha256-0e22oCkuKASNsBNPG8lL4o2jH4LvUEWL5UUkW8zBwaw=";
+  };
   onegayi-smart-tagger = {
     owner = "onegayi";
     repo = "Obsidian-Smart-Tagger";
@@ -44211,8 +44373,8 @@
   oneline = {
     owner = "phangky";
     repo = "obsidian-oneline";
-    version = "0.2.2";
-    hash = "sha256-C5H5VXQbvDTlhlSuOftZ9S6En6Dpt8irWZvuNmIehqQ=";
+    version = "0.3.0";
+    hash = "sha256-3SZj0f0bjkUJWUXZGC1PhtuoxazfpcfY5jkuAz/dfBU=";
   };
   onenote-ferry = {
     owner = "alcatrazyu";
@@ -44247,8 +44409,8 @@
   onenote-style = {
     owner = "sundowna";
     repo = "obsidian-onenote-style";
-    version = "2.4.6";
-    hash = "sha256-9YeK41MLNe0+7wDNkcfm41rIk98j5jGqcrAK1nmNK1k=";
+    version = "2.5.1";
+    hash = "sha256-7Jrv26vyMWiAm+gNPJmnHNwpxFuFsVy22SO6zccxSW8=";
   };
   onlyworlds-builder = {
     owner = "onlyworlds";
@@ -44541,8 +44703,8 @@
   open-or-create-file-command = {
     owner = "iparips";
     repo = "open-or-create-file-obsidian-plugin";
-    version = "0.5.6";
-    hash = "sha256-APl7nzntreQ9cLfE1cN9/oZ34R9P/ImP/6670x56w5o=";
+    version = "0.5.7";
+    hash = "sha256-q8p6rBCR1jwPy857vjmbvAY/8R/BQyCLZmA6o8nsdxo=";
   };
   open-plugin-settings = {
     owner = "Mara-Li";
@@ -44776,8 +44938,8 @@
   opentodo = {
     owner = "opentodoapp";
     repo = "obsidian-opentodo";
-    version = "1.22.2";
-    hash = "sha256-cstMWU2M+DQj0vdO6cvI3tOt6hBmCOJqBIONIcHimuY=";
+    version = "1.23.1";
+    hash = "sha256-GccePqdtJLARzqV1KAK9jsQkgHLk5sbKFZ7RLMF2A38=";
   };
   opentodo-shortcodes = {
     owner = "gestaltfabrik";
@@ -45595,6 +45757,12 @@
     version = "1.0.1";
     hash = "sha256-XaaeFv/EKQKrCqR+etLmBmk4Ekg6+2AZDXD2SNdCa7M=";
   };
+  pano-design-references = {
+    owner = "huseyingayiran";
+    repo = "pano-obsidian";
+    version = "1.0.0";
+    hash = "sha256-xrfVWZ3734HsD+AUun1GK+U6kaJtkF3Odvj828rhcL0=";
+  };
   pantalytics = {
     owner = "pantalytics";
     repo = "pantalytics-obsidian";
@@ -45616,8 +45784,8 @@
   paper-bridge = {
     owner = "bit-penry";
     repo = "Paper-Bridge";
-    version = "0.2.2";
-    hash = "sha256-LcX8/LbLlxNxcyD13E0N+bd2xivwJcyfuVC1O6JlEWc=";
+    version = "0.2.3";
+    hash = "sha256-37x6hbsmaXluI2CyLT2tC1UF/IBsleqyC9q79ZpFCwc=";
   };
   paper-college = {
     owner = "angroys";
@@ -45688,8 +45856,8 @@
   paper-plus = {
     owner = "duoan";
     repo = "obsidian-paper-plus";
-    version = "1.1.0";
-    hash = "sha256-M1dQemh1vKt8TB4crgvlATftU9HiotVUq74Hh1uxt6A=";
+    version = "1.2.1";
+    hash = "sha256-kb2j2wPjS2+JzEsDzVygszac8nDsp8yzW1j98Lt2ALc=";
   };
   paper-reader = {
     owner = "zixun-ai";
@@ -45712,8 +45880,8 @@
   paper-trail = {
     owner = "jorritvanderheide";
     repo = "obsidian-paper-trail";
-    version = "2.7.0";
-    hash = "sha256-+95iDjxVeCdCwZXinseIIcZb/S7JbF5jW8hLWSAZY8g=";
+    version = "2.8.0";
+    hash = "sha256-eDdjM3rstSmMqBHBFZM7MTiaV52x7I5AdE1+548Bzxk=";
   };
   paper_importer = {
     owner = "chenzhekl";
@@ -45742,8 +45910,8 @@
   paperforge = {
     owner = "lllin000";
     repo = "PaperForge";
-    version = "2.0.37";
-    hash = "sha256-RnY9xkK5JvTfGgqBd75ddBWeFVI0O4pZi2Z8VS2orMQ=";
+    version = "2.0.39";
+    hash = "sha256-aODY65UU141YaUdOk7CiZYjSpOeeVC2L2u9UR90jGFc=";
   };
   paperish-presentation = {
     owner = "bcardiff";
@@ -45754,8 +45922,8 @@
   paperize = {
     owner = "johannes-kaindl";
     repo = "obsidian-paperize";
-    version = "0.11.2";
-    hash = "sha256-uW/gcspqCbCGAEV6ZRAcP7K808Yw+7UdBkqn1VgaIw4=";
+    version = "0.11.3";
+    hash = "sha256-Wd6h1ohWXDbppV9v8sMfpWTZCpvctPqn3UG6ZoBQrLM=";
   };
   paperlane = {
     owner = "prorhap";
@@ -45772,8 +45940,8 @@
   paperless-storage = {
     owner = "johannes-kaindl";
     repo = "paperless-storage";
-    version = "0.10.0";
-    hash = "sha256-mDNekUVXPCQM8mBb9Y2QNImPbfONHogFLR2kVcvw9uY=";
+    version = "0.10.1";
+    hash = "sha256-c7TMv8k7h1bVVVko3D3Qi4Fs5RSKhZq9R2ECv31YMEs=";
   };
   paperless-sync = {
     owner = "itsanhreal";
@@ -45934,8 +46102,8 @@
   parleyport = {
     owner = "junkerderprovinz";
     repo = "parleyport";
-    version = "1.5.4";
-    hash = "sha256-ixeoJ0LDKvRT0Dh77tmbNNe9yliZkvqDFBxF4gtVZus=";
+    version = "1.5.5";
+    hash = "sha256-x4aVGSi9vPNr4BV7DNePeAQ9qD1QcTmgLe4xzQupjww=";
   };
   parsi-docx-exporter = {
     owner = "hadimozaffari75-source";
@@ -46002,6 +46170,12 @@
     repo = "obsidian-password-kanban";
     version = "0.6.10";
     hash = "sha256-H0BO8FCccpPsrx4WCDrwc4BU1ynAvOvDRzyHmrmOodo=";
+  };
+  password-locker = {
+    owner = "gradyyoung";
+    repo = "Obsidian-Password-Locker";
+    version = "1.0.4";
+    hash = "sha256-ookkXv6P8j781B5uxZ8aPpE3DyIlH2KMsOdM4+WE6ek=";
   };
   password-manager = {
     owner = "pandanocturne";
@@ -46174,8 +46348,8 @@
   pathfinder-session = {
     owner = "mustafmst";
     repo = "pathfinder-session-obsidian";
-    version = "0.3.1";
-    hash = "sha256-Icc3nNwYp2aRZaCOCJ1Lr20ebvWyAglRmi/yq5hObmY=";
+    version = "0.3.2";
+    hash = "sha256-B0b5PlDEjyeyTy2odQtFQkJ3Vg6QS60uY8NlrDwOzW0=";
   };
   pathlinker = {
     owner = "Kay607";
@@ -46360,8 +46534,8 @@
   pdf-pager-hz = {
     owner = "heptazero";
     repo = "obsidian-PDF-pager";
-    version = "0.1.22";
-    hash = "sha256-B33Tca0zk/7Qol9GhizW6TL6i+xhJFiMQbwNQqTej/E=";
+    version = "0.1.23";
+    hash = "sha256-kX+V5/0fQVl1E4e0uhZLX+b7pKF8fqfjTFSQfIQ5n6g=";
   };
   pdf-paste = {
     owner = "cormac-c";
@@ -46492,8 +46666,8 @@
   pdf-translator = {
     owner = "daiyonglin";
     repo = "Obsidian-PDF-translator";
-    version = "0.2.5";
-    hash = "sha256-xfCVxEloh5yL3BWRuF9dDaK8mitOmmB2XeSzftu5TBc=";
+    version = "0.2.6";
+    hash = "sha256-qrj2gvs7k0yn1BbtuUzmmWU8PcVYo/yYE1YpTfGcw5E=";
   };
   pdf-versioning = {
     owner = "delino-wkb";
@@ -46854,6 +47028,12 @@
     repo = "personal-development-plan";
     version = "1.0.8";
     hash = "sha256-Ir3aSdZrtrvRvsOUpTKcTSdRI1qp4+kPfwLPlXQ2akI=";
+  };
+  personal-file-markers = {
+    owner = "dnarts";
+    repo = "personal-file-markers";
+    version = "1.1.4";
+    hash = "sha256-77jgYw2bQO7zk1sQwYPQWNJeQ/dzwTM8luXMgd/rcRs=";
   };
   personal-finance = {
     owner = "lberts";
@@ -47254,14 +47434,14 @@
   pineapple-cantonese = {
     owner = "louiseleeai";
     repo = "pineapple-cantonese";
-    version = "1.7.1";
-    hash = "sha256-0ygjNQE7bEqr7GAeMuHLkCEVDhfQvTlKO4t23sqb0Xg=";
+    version = "1.7.3";
+    hash = "sha256-VME2WXMZFwTsjsfGpPOuI0sJQEEsnwz+eALkX3Xii3c=";
   };
   pineapple-english = {
     owner = "louiseleeai";
     repo = "pineapple-english";
-    version = "1.7.1";
-    hash = "sha256-eBUobZ3wAirzHB6TwFzVVFwsiJKv6TgTDODysRGbClU=";
+    version = "1.7.3";
+    hash = "sha256-aNpvPqs+pOQa+nysxq1Emrbu+wVJ2mQSfL62Ty5ZSW0=";
   };
   pinit = {
     owner = "habit-labs";
@@ -47416,8 +47596,8 @@
   pkm-assistant = {
     owner = "jdhole";
     repo = "pkm-assistant";
-    version = "2.5.0";
-    hash = "sha256-bNMBoBISdxczhbLfO1Fokf4j7GA3fHX7pFqmNp1wSoY=";
+    version = "2.5.1";
+    hash = "sha256-web1kcwNcpBSIoftGOMgefYRJwNPbERhkwKlSWYyJR8=";
   };
   pkm-suite = {
     owner = "visual-notes";
@@ -47743,6 +47923,12 @@
     version = "0.1.2";
     hash = "sha256-QmcmVWusggOpGcZy7ZAetmF7s+3CXUVLT8C/XwYd97w=";
   };
+  plantuml-scribe = {
+    owner = "kulei007";
+    repo = "obsidian-plantuml-scribe";
+    version = "0.0.3";
+    hash = "sha256-O4KVSGuQByq4xcCgzKWxypDsKEhRlkXLswCXPamj3+M=";
+  };
   platform-ready-check = {
     owner = "baocanmou";
     repo = "obsidian-platform-ready-check";
@@ -48058,8 +48244,8 @@
   podnotes = {
     owner = "chhoumann";
     repo = "PodNotes";
-    version = "2.29.1";
-    hash = "sha256-jXoQLL7dL2N7ULWFAMBvGTjndV6jR0GVgVp5NXtafQg=";
+    version = "2.29.3";
+    hash = "sha256-vBN3kTnvDhcpaL8WtcqCDSiPYMuCzI20xFhRbx8L5Gg=";
   };
   podwise = {
     owner = "hardhackerlabs";
@@ -48256,8 +48442,8 @@
   portable-markdown = {
     owner = "netscr1be";
     repo = "PMD-Tools";
-    version = "0.1.6";
-    hash = "sha256-b2VdaEav50yYu3fyPhHJ77dD6vfcm/jUS2ylvJczHmY=";
+    version = "0.1.8";
+    hash = "sha256-xz2ZWdf+kTmEF5rRjP+GNl9uRBNd4Lx4dAm4ym2QngQ=";
   };
   portals = {
     owner = "samaraliwarsi";
@@ -48535,12 +48721,6 @@
     version = "0.2.7";
     hash = "sha256-Yu1UnxoMhR+OpdFHKtuTHpEVPc/s/OjaVbUEhC6jjiY=";
   };
-  pretty-properties = {
-    owner = "anareaty";
-    repo = "pretty-properties";
-    version = "2.3.7";
-    hash = "sha256-jsDLn5wwJPo4RJWDKGcYAs9UlsDoQKAzNJO8J5a5/IQ=";
-  };
   pretty-punctuation = {
     owner = "philiplinden";
     repo = "obsidian-pretty-punctuation";
@@ -48590,10 +48770,10 @@
     hash = "sha256-nsN8+lpE8ZTSVjqGkUyYwlzVN2vAJ4AAcS2ilJotIHk=";
   };
   primecore-search = {
-    owner = "lmce72";
+    owner = "sliverwind-ginnokaze";
     repo = "radar-search";
-    version = "2.2.2";
-    hash = "sha256-vhg9FI+VLaSzNM6iEpeG7EiKSDZG+wopWqk/h5PVmY4=";
+    version = "2.3.0";
+    hash = "sha256-BrVj/JajItK9uDWUtcFBrF8YMHwWmIEaPy2sTMJEhTI=";
   };
   primetask-sync = {
     owner = "taskcore-dev";
@@ -48676,8 +48856,8 @@
   prism-viz = {
     owner = "floorianmb";
     repo = "prism-viz";
-    version = "0.9.0";
-    hash = "sha256-2vgXyvwKR7j/EBsy9PvRwBiLmKI7A+q8J49oYqyVP1I=";
+    version = "0.9.5";
+    hash = "sha256-1w3dZB+HZN9eHpDENj18L5/AVm1kuX6WyadRPGxKiqk=";
   };
   prisma = {
     owner = "pedromagnobr";
@@ -48979,6 +49159,12 @@
     version = "1.1.0";
     hash = "sha256-fw9f0RQhlQU2wsRG8JT/NAbxTH9EKgzLOBBVxVlhhK8=";
   };
+  prompt-terminal = {
+    owner = "demo-kode";
+    repo = "prompt-terminal";
+    version = "0.1.0";
+    hash = "sha256-QuU94euGaXeJOOaeY59Qy/GwVFsYxQr1ZCbYwWgNXds=";
+  };
   promptbox = {
     owner = "istefox";
     repo = "promptbox";
@@ -49258,8 +49444,8 @@
   pseudonymizer = {
     owner = "johannes-kaindl";
     repo = "pseudonymizer";
-    version = "0.5.0";
-    hash = "sha256-X+C27+KgFk3S+yF2WSent191saTN3+FgGO/uYgjBOU4=";
+    version = "0.6.1";
+    hash = "sha256-adA6sQCDbNoncwdAQjiLpZFCk47RHCGyjmxJsCD6kLE=";
   };
   pseudonymizer-tool = {
     owner = "core-hn";
@@ -49882,8 +50068,8 @@
   quick-drop = {
     owner = "matthew-pot";
     repo = "obsidian-quick-drop";
-    version = "0.2.2";
-    hash = "sha256-vX9bu3lpfdVAlyJGiHWJEShq81Ee1WJ3FiuSWoVvteQ=";
+    version = "0.3.0";
+    hash = "sha256-j+/vrMqLA57m5oNJfYIrLVQMTeYyDDHd2Zes0qcB8FU=";
   };
   quick-editing = {
     owner = "hanser0521";
@@ -49900,8 +50086,8 @@
   quick-expand-selection = {
     owner = "mushan-bit";
     repo = "quick-expand-selection";
-    version = "1.2.0";
-    hash = "sha256-mt3YTa3OvlSRG78awC9mR9Kzqo5ydj3G3km4H/FdOfY=";
+    version = "1.2.1";
+    hash = "sha256-6NyXtyf0ZVUylJwuBvd+awcf624BmhiA5faYwNKbYRU=";
   };
   quick-expense = {
     owner = "moboku";
@@ -49923,10 +50109,10 @@
     hash = "sha256-5I43WOsQ6ElDOnpgZ9YtGvthWCv6i5RxFbR0X7LHU/U=";
   };
   quick-file-name = {
-    owner = "Wapply";
+    owner = "wapply";
     repo = "obsidian-quick-file-name";
-    version = "1.0.3";
-    hash = "sha256-dLQbCuNc/fG6sJYsr1+rlXWqVOarrDpO2puLVJ0Dxg8=";
+    version = "1.0.4";
+    hash = "sha256-cGsIoU55VU1eboiSj5V2hJmgHcR0PfTByY+i1ok7IhU=";
   };
   quick-github-sync = {
     owner = "m1llky";
@@ -50111,8 +50297,8 @@
   quickadd = {
     owner = "chhoumann";
     repo = "quickadd";
-    version = "2.35.0";
-    hash = "sha256-xLkvgeuHuOfsofMomW4I66mMc9kfIjR9JsVHrvalHFA=";
+    version = "2.35.1";
+    hash = "sha256-lYINwRKR5Pw11z4cylpOJsGzfrVEDC2IxVbdVNR/eZE=";
   };
   quickcite = {
     owner = "ismailsaoulaj";
@@ -50297,8 +50483,8 @@
   quran-hadith-fetcher = {
     owner = "afzgit";
     repo = "Obsidian-Quran-Hadith-Fetcher";
-    version = "2.2.5";
-    hash = "sha256-I5tW5TiTFVFtHBxdhEomYTTrK1axToMGcLcaD2E94Mg=";
+    version = "2.3.0";
+    hash = "sha256-AEX9VZCMkFBKTCpXR6+tBpUawK0w7AX0lAUxRXpj8UU=";
   };
   quran-helper = {
     owner = "ammarcodes";
@@ -51534,8 +51720,8 @@
   related-view = {
     owner = "carlb01";
     repo = "related-view";
-    version = "1.1.14";
-    hash = "sha256-mgyJdO1Arjz+A3md3duPV0Vkd7E/HXamvbPPsIc7MR4=";
+    version = "1.1.15";
+    hash = "sha256-x2IT4pLUCajIydwKbLHw1efK3RkKDe9avOFDEHSjQcE=";
   };
   relatetime = {
     owner = "deepsealight";
@@ -51684,8 +51870,8 @@
   remarkable-tagged-sync = {
     owner = "thomas-hochbichler";
     repo = "obsidian-remarkable-tagged-sync";
-    version = "1.12.1";
-    hash = "sha256-TC5u5BjPelq2R8sLL9ze/LKmaL02RVhIYS9uwBQEAGQ=";
+    version = "1.12.2";
+    hash = "sha256-cICHlSYYBKV7b5HM5rfFx17VGudp2SrNOTf7C3Ek/WQ=";
   };
   remarkable-two-way-sync = {
     owner = "raccoon-overlord-dev";
@@ -52794,8 +52980,8 @@
   rpg-publisher = {
     owner = "jollyorc";
     repo = "rpg-publisher";
-    version = "1.3.0";
-    hash = "sha256-W3U+jS4dBFSKKP/ZHBnwmbUqCgRrnKeV/ueN8JirExE=";
+    version = "1.4.1";
+    hash = "sha256-38fZ5bxhPAAFtRPatBl2HUOWUbgADe2BGlTISgQevWg=";
   };
   rpg-scene-maker = {
     owner = "vegolas";
@@ -53004,8 +53190,8 @@
   rutypograph-ob = {
     owner = "ruv64";
     repo = "ruTypographOB";
-    version = "3.0.0";
-    hash = "sha256-Yv8ht1iKSHtgUy/bY35irmUM15ymhg63PRB4AWyTl1E=";
+    version = "3.2.0";
+    hash = "sha256-wHMHsqQAHnaMxMYtH0IHhSID+8gXUmxOU2LYmX6Wx6w=";
   };
   ruune-sync = {
     owner = "internet-of-humans";
@@ -53226,8 +53412,8 @@
   santi-younger-tools = {
     owner = "santiyounger";
     repo = "obsidian-santi-younger-tools";
-    version = "1.0.25";
-    hash = "sha256-oF1RDpWrRINWdW4K7rXfwXlWScp8JuRRt52oSvkz900=";
+    version = "1.0.26";
+    hash = "sha256-wSt4+9XOwUGdiga45IZLnXRvDb3SP8Rau3tSSCqp01Y=";
   };
   sanyuan-context-router = {
     owner = "lkh-cq";
@@ -53502,8 +53688,8 @@
   scribe-ai = {
     owner = "itsdalk-lane";
     repo = "Scribe-Ai";
-    version = "1.2.3";
-    hash = "sha256-xDhWDCTi4WVf5Sqe2MVS0VAUATfYm1YTYxVfMUngOnk=";
+    version = "1.2.4";
+    hash = "sha256-eIZaGCvrfH8LmUGk49+Lh5LTGpLzw6KX9Hsdz76oagQ=";
   };
   scribe-of-lagash-focus = {
     owner = "aescanes";
@@ -53994,8 +54180,8 @@
   sefaria-reader = {
     owner = "davidschapiro";
     repo = "sefaria-reader";
-    version = "0.4.2";
-    hash = "sha256-o/t9iige3Xl3kOBjOzQgRg4zcNGjWdJ1JOcEMf4z3BY=";
+    version = "0.5.1";
+    hash = "sha256-WcOIEWUVEDdbbTdIffWDhIV+Epvj1kdKd6qDycWN13s=";
   };
   segerlab = {
     owner = "ksemkav";
@@ -54054,8 +54240,8 @@
   selection-assistant = {
     owner = "lambda9527-a11y";
     repo = "selection-assistant-obsidian";
-    version = "1.0.3";
-    hash = "sha256-lFypU5HXkLNNH6oTQVlXdoNPAxgVaJ30YnToTfLCALk=";
+    version = "1.0.4";
+    hash = "sha256-QV8BilczdbKOgcOVvDtVYH7dCRB+eUDFT2YB9OV9aB0=";
   };
   selection-comments = {
     owner = "kexue-nju";
@@ -54114,8 +54300,8 @@
   self-contained-markdown-exporter = {
     owner = "frxn4f";
     repo = "Obsidian-FlatMD";
-    version = "0.1.1";
-    hash = "sha256-9mQdlf2+qa2JyRfI22WCtGPayk7nyQOWuEmsOmVmkW8=";
+    version = "1.0.0";
+    hash = "sha256-Q0bct0M4/2GEzoKxPaO/GWYWgRiChzKfQ+kvwvUhe8E=";
   };
   self-hosted-llm-vault-agent = {
     owner = "jlueschow";
@@ -54270,8 +54456,8 @@
   send-to-keep = {
     owner = "ikkp";
     repo = "obsidian-send-to-google-keep";
-    version = "1.2.5";
-    hash = "sha256-5hrivB/kaoAQuQSz/j68ubmL8y8IZXj8aX6tCCPawvs=";
+    version = "1.2.6";
+    hash = "sha256-hUpK4LwulPQzBQJqxGLE2Xy2M31tJEVAGI6JAj0bd2I=";
   };
   send-to-things = {
     owner = "afnizarnur";
@@ -54378,8 +54564,8 @@
   session-atlas = {
     owner = "olegtestov";
     repo = "obsidian-ai-session-atlas";
-    version = "2.27.0";
-    hash = "sha256-so7DTkoI98Z5iZPVW1Knq/qtCxGE7jf87Fz6ZHrV1mQ=";
+    version = "2.27.2";
+    hash = "sha256-urOllEhGhAgOrMaq5yVUaWYF3Cxf54f2i79cIAPB3+8=";
   };
   session-link-titles = {
     owner = "cantbeblank96";
@@ -54432,8 +54618,8 @@
   settings-assistant = {
     owner = "johannes-kaindl";
     repo = "settings-assistant";
-    version = "0.21.0";
-    hash = "sha256-MYOhzXinN8WA9Fj6kdhYURlVnPwK58AmZDsNxPiQRdY=";
+    version = "0.21.1";
+    hash = "sha256-5GfKOg3PrKAQHIs9VhWnTL3474SAhVhTQAFERbdvh4M=";
   };
   settings-float = {
     owner = "swartzrock";
@@ -54528,8 +54714,8 @@
   shadow-tree = {
     owner = "johannes-kaindl";
     repo = "shadow-tree";
-    version = "0.5.0";
-    hash = "sha256-ybFeO6LNvflUQnnPnjtsv3k5ARPI0HJUWQzXqY5dqB8=";
+    version = "0.6.0";
+    hash = "sha256-Mo7VYFydHPWFSWThX/XvhV8qHiLSxOQvkbTdQY+mGoI=";
   };
   shadowdark-statblocks = {
     owner = "caulfieldsbrain";
@@ -54582,8 +54768,8 @@
   share-to-notionnext = {
     owner = "jxpeng98";
     repo = "obsidian-to-NotionNext";
-    version = "2.8.4";
-    hash = "sha256-oGia1MKiymX9Kr7iA/PBtGLq16Wm6R8MUejM2fHdhOk=";
+    version = "2.9.0";
+    hash = "sha256-RV5aZJ1ELT+NvnOlwwuH5sc9agcipAUxFqe7029pvAU=";
   };
   share-to-save = {
     owner = "chenxiccc";
@@ -54654,8 +54840,8 @@
   sheetsmith = {
     owner = "richie735";
     repo = "obsidian-sheetsmith";
-    version = "0.12.0";
-    hash = "sha256-wzM4PyoLoZFGa3IeB4+BUYvoq06EuvFrStSJzyoRBtw=";
+    version = "0.13.0";
+    hash = "sha256-orvtK2cNG1jeO+nc4FrUkg4LzRJgN+doT6QWWIVIFP8=";
   };
   sheetwise = {
     owner = "formchime";
@@ -54900,8 +55086,8 @@
   side-by-side-diff = {
     owner = "nblum";
     repo = "obsidian-side-by-side-diff";
-    version = "0.14.1";
-    hash = "sha256-7VFtW9vLwqIyfOfOfsFxo0jE0+zz92vm80xd2iMemMU=";
+    version = "0.14.2";
+    hash = "sha256-Z48TOPRPCwCgTyD/Sre2Pk4SeJF/HktT4T6EPvbJZNA=";
   };
   side-comments = {
     owner = "guoxueziliao";
@@ -55776,8 +55962,8 @@
   single-file-section-cards = {
     owner = "jordanlong121";
     repo = "singlefilesectioncards";
-    version = "2.7.0";
-    hash = "sha256-m6lFmDRfdgnggX+a3P9Wos8QUE9TIhHckARxHp4jo40=";
+    version = "2.7.1";
+    hash = "sha256-CF+cu0x8KeuqqtPBTSb4kYN+g9VBYBiX5kueB4c3Rco=";
   };
   single-html-export = {
     owner = "ddeok";
@@ -55860,8 +56046,8 @@
   sketchnote = {
     owner = "bigorneau15652";
     repo = "sketchnote-obsidian";
-    version = "1.1.2";
-    hash = "sha256-HtYowRCq41vcEq3I45lndaWw9KKIbC5UK8pSo8vwDbE=";
+    version = "1.2.1";
+    hash = "sha256-3N+SZmMEuxBCfaFq99xRC/xr6UeDpFmXT7GoUKXbLv4=";
   };
   sketchpad = {
     owner = "mozzaren";
@@ -55881,11 +56067,17 @@
     version = "0.10.4";
     hash = "sha256-YZcW1K+9Gl0jRfETAVSbdI3QckbiXMo6a6rXntEsOjw=";
   };
+  skill-matrix = {
+    owner = "descomanian";
+    repo = "skill-matrix-for-obsidian";
+    version = "1.2.0";
+    hash = "sha256-rgnqFBNEHxbwVtRyn6E9KJJLNbJvC6ciB7Rra8x+v4A=";
+  };
   skill-switchboard = {
     owner = "ouatis";
     repo = "obsidian-skill-switchboard";
-    version = "0.10.1";
-    hash = "sha256-7pCfFaIMjOUPf5UafuQ7a3WLwFv3pOsBcb9bByhN57A=";
+    version = "0.10.2";
+    hash = "sha256-tn8l95AOSacwub0zSuWYNeGTEeQq9QIibwCRxp01PTg=";
   };
   skill-symlinks = {
     owner = "v-samodelkin";
@@ -56028,8 +56220,8 @@
   slide-deck = {
     owner = "johannes-kaindl";
     repo = "slide-deck";
-    version = "0.31.0";
-    hash = "sha256-mKdiTWKQzqfjrz+AkDXVm3jXg43kGJiJHRlUDTEML6Y=";
+    version = "0.31.2";
+    hash = "sha256-5urPBdTLmDoPutjzuQaFKYqA3hLSv/of8ZKfBpgRhjE=";
   };
   slide-deck-viewer = {
     owner = "viggomeesters";
@@ -56658,8 +56850,8 @@
   solo-oracle = {
     owner = "wickedcreativesystems";
     repo = "solo-oracle";
-    version = "0.4.2";
-    hash = "sha256-bXCSqeCSjgihRRUGjRauGOREdL5lV+tilnp4Gc4kne4=";
+    version = "0.4.3";
+    hash = "sha256-lr69s4hTprG53epod3NSVsd1U3X5GNNCckUd98nPtZ8=";
   };
   solo-rpg-toolkit = {
     owner = "alexkurowski";
@@ -56682,8 +56874,8 @@
   songfolio = {
     owner = "nastase";
     repo = "songfolio";
-    version = "1.3.0";
-    hash = "sha256-4mgO5IPjVlcrc+tpRkXbp5MDifaIlQYQNPgudT7nKTg=";
+    version = "1.3.1";
+    hash = "sha256-tGf7IJrTWZ7SRCq5qZQoMM711n3xNt95jGEAivMnSiw=";
   };
   songwriter = {
     owner = "wesswart77";
@@ -56874,8 +57066,8 @@
   spaced-writing = {
     owner = "virus7976";
     repo = "obsidian-spaced-witing-repetition";
-    version = "0.13.65";
-    hash = "sha256-7dhFhMyaagU+TQfydCFj9EjzFcMkBynm/Fw8madfhn8=";
+    version = "0.14.0";
+    hash = "sha256-0QhI9/IUGKrZ1BMalqfgrrSbigUzDkt0eXdrITsD/DU=";
   };
   spaceforge = {
     owner = "dralkh";
@@ -57528,8 +57720,8 @@
   stashpad = {
     owner = "grub-basket";
     repo = "SP";
-    version = "0.712.4";
-    hash = "sha256-/mvLt2rqLkV75fED8Qm/IAljn3PofPm5BGrGeD5xRzM=";
+    version = "0.714.4";
+    hash = "sha256-IwOvUadTmRiOHTOYe9O781hSJg9q7UF70rRDxelc8Cw=";
   };
   stashpad-docs = {
     owner = "stashpad";
@@ -57696,8 +57888,8 @@
   stickyflow = {
     owner = "stickyflow";
     repo = "obsidian-sfl";
-    version = "1.8.0";
-    hash = "sha256-Roe1t0t0URK6u/e+sLDqoebQF6Secg/C9QGnNhaulC8=";
+    version = "1.8.2";
+    hash = "sha256-GOJEMBuc/sp+hjXIDK4HcXblZdpMb02K1mTmtkhpkxE=";
   };
   stickytop-notes = {
     owner = "theocerveralede";
@@ -57786,8 +57978,8 @@
   story-forge = {
     owner = "mmomm-org";
     repo = "obsidian-story-forge";
-    version = "0.7.4";
-    hash = "sha256-oB7qXqbLjemJq7t8/QurZGZ5nAMgLLgzjB6kt6gjnbk=";
+    version = "0.8.0";
+    hash = "sha256-qUeFcOdaou6SKl+hGMrHvkvbN3ld/2L9EkgiOIWPA2E=";
   };
   story-map = {
     owner = "prohui";
@@ -58182,8 +58374,8 @@
   style-tuner = {
     owner = "dyse-sofqi";
     repo = "obsidian-style-tuner";
-    version = "1.3.8";
-    hash = "sha256-ZK8AcRZCb2+xWoGJYaXnFqX7/aaHNs0jjmGXgy9ljp4=";
+    version = "1.3.10";
+    hash = "sha256-x+s0dxaxlfUbpoV6jl8xW+qGR+40qpsyctB3+KeU+L0=";
   };
   style-tweaker = {
     owner = "tracingorigins";
@@ -58362,8 +58554,8 @@
   super-duper-audio-recorder = {
     owner = "madpin";
     repo = "super-duper-audio-recorder";
-    version = "1.1.1";
-    hash = "sha256-N5gKjG9sG4u4j77LCC8D/NUHO+ImS57Tki31AMo0Ufc=";
+    version = "1.1.3";
+    hash = "sha256-1drI0HpGIlEEzgB3oCnrJTW/PYhDo2HTgAaZujfWHWA=";
   };
   super-ical-export = {
     owner = "superskypper";
@@ -58620,8 +58812,8 @@
   svg-studio = {
     owner = "johannes-kaindl";
     repo = "svg-studio";
-    version = "0.9.2";
-    hash = "sha256-hfu0s1H0TKrFXmpHdkiPjpgX/GxgTFU2pCnn3feDCSU=";
+    version = "0.10.0";
+    hash = "sha256-QHTYZAv0jGrtGWBxhukL2350ZkVnoWx7I4tn9DurV4E=";
   };
   svg-styler = {
     owner = "arg1998";
@@ -58953,23 +59145,11 @@
     version = "0.4.5";
     hash = "sha256-PfR12eu+2Ue1W9ksigdzf5/kKsgwrd2dGnZ5KMoCBvY=";
   };
-  synced-trash = {
-    owner = "netgraniz";
-    repo = "SyncedTrash";
-    version = "1.1.0";
-    hash = "sha256-SJHh02oOIaRYTQgezY2QGdFV1OorICIIToxn5pQNo/A=";
-  };
   synced-up = {
     owner = "vicmosin";
     repo = "obsidian-synced-up";
     version = "0.2.3";
     hash = "sha256-jdu/cCv/BxdoYVLP1W/6sq8Zc+KGp71X5+I4AzNbhBo=";
-  };
-  synced-vault = {
-    owner = "netgraniz";
-    repo = "SyncedVault";
-    version = "1.0.2";
-    hash = "sha256-6++bqsms/y1uwWX8Uu1yZSHqJjlhLorFidlMbc1U5Tw=";
   };
   syncftp = {
     owner = "alex-donnan";
@@ -59304,8 +59484,8 @@
   tab-selector = {
     owner = "namikaze-40p";
     repo = "obsidian-tab-selector";
-    version = "0.9.7";
-    hash = "sha256-k7Z3m7hyZ/apbc3XTRaJoEqQGhvR9/a0N1yyxhjU9oU=";
+    version = "0.9.8";
+    hash = "sha256-k31Fotj+MuHRUAWv0VgahKrcy3uhQM7PXAHYI5bxxIY=";
   };
   tab-settings-enhanced = {
     owner = "wonderez";
@@ -59523,6 +59703,12 @@
     version = "0.3.0";
     hash = "sha256-DiizxThVkU+cu/oqa8/7qiJxUXtRSNtQjmipgNsFufQ=";
   };
+  table-merge = {
+    owner = "taigakoizumi";
+    repo = "table-merge";
+    version = "1.0.0";
+    hash = "sha256-305JPJUGqNVlWjczofFMZJJnwrz9e0vDzcRXKyx8m2Q=";
+  };
   table-of-content = {
     owner = "secum3r";
     repo = "table-of-content";
@@ -59628,8 +59814,8 @@
   tables = {
     owner = "aztekgold";
     repo = "obsidian-tables";
-    version = "1.6.1";
-    hash = "sha256-lnkduUbakC6TNM39v7escxepBeDhDsm9EYLH3K45fz0=";
+    version = "1.6.2";
+    hash = "sha256-jp9gsGwfHVG/ogD67AosR8o70QvBI3x8ZqY6D9N/W+Q=";
   };
   tabletop-clocks = {
     owner = "wickedcreativesystems";
@@ -59712,8 +59898,8 @@
   tag-along = {
     owner = "jorritvanderheide";
     repo = "obsidian-tag-along";
-    version = "2.6.2";
-    hash = "sha256-zwDcwlTb18rfgmnMgNjcuhq2N6JsTQbl5n68U5te9cw=";
+    version = "2.7.0";
+    hash = "sha256-z5wtQQ+mqzUO/RYD6QgWnjTq8OIvh9DcYj+4M5DSIsY=";
   };
   tag-and-tally = {
     owner = "matalina";
@@ -59994,44 +60180,44 @@
   tahoe-code = {
     owner = "krishnanefx";
     repo = "obsidian-tahoe-code";
-    version = "1.5.9";
-    hash = "sha256-0Ixl+jOXJAhdSuYCz+tvVpOl8K05muPIpZlg0BvpkEw=";
+    version = "1.5.10";
+    hash = "sha256-vjaK1ew+IJofL/ZkSv6ZFVidSucrX6iaX//paZj6S84=";
   };
   tahoe-glass = {
     owner = "krishnanefx";
     repo = "obsidian-tahoe-glass";
-    version = "1.5.8";
-    hash = "sha256-NmAvXQ4Nm4Kc7zO5iqwrDFfnxD91qFAWm/4FX8+k6ZM=";
+    version = "1.5.9";
+    hash = "sha256-lWwoDR3OwAMXkJeqN0UVN+cBNvpttwmCjpM8qLNeJ+Y=";
   };
   tahoe-intelligence = {
     owner = "krishnanefx";
     repo = "obsidian-tahoe-intelligence";
-    version = "1.3.9";
-    hash = "sha256-8mvTbeauFK6Iz7yf697+OjGe68E9PZbd2uO0h5hesQ4=";
+    version = "1.3.10";
+    hash = "sha256-VT6vipM12ToEb+8I0VHQgTqy2jvkdQiVyu88RUGgzEo=";
   };
   tahoe-math = {
     owner = "krishnanefx";
     repo = "obsidian-tahoe-math";
-    version = "1.2.8";
-    hash = "sha256-b780uRA2ILGS7OBbljSEI3Uefa1ZYbLbAKi6L+Z5RFE=";
+    version = "1.2.9";
+    hash = "sha256-f0dAlvErfYNynw5lZrQ6F9Z4yCJrhU7UWzBjbToJNYQ=";
   };
   tahoe-ocr = {
     owner = "krishnanefx";
     repo = "obsidian-tahoe-ocr";
-    version = "1.2.9";
-    hash = "sha256-igAv4K1l3tEbAFPgDCor5t9jQ2gQr7VENuTLl7RJOKA=";
+    version = "1.2.10";
+    hash = "sha256-6Wa4354cUjiPLnKpMSpWONIDADKtblkHDa4i8T9ODB0=";
   };
   tahoe-organize = {
     owner = "krishnanefx";
     repo = "obsidian-tahoe-organize";
-    version = "1.4.5";
-    hash = "sha256-MaIYW4Q+fwaNf71Z44wvu0eLxUkSpIWdz2uxruxvFJo=";
+    version = "1.4.6";
+    hash = "sha256-ssb7E0TQWKSauyju+mJehcOmLuvSeX8VrRTqFbfKNMI=";
   };
   tahoe-pinyin = {
     owner = "krishnanefx";
     repo = "obsidian-tahoe-pinyin";
-    version = "1.13.8";
-    hash = "sha256-mRTs1bGec8352sWZrdzwUPmUUvdw5shYm2nvrqrWpOg=";
+    version = "1.13.9";
+    hash = "sha256-cmKNqgN6CxFim3vC8LOdOEisPc2E5g6XrneG/4xVtQo=";
   };
   tahoe-run = {
     owner = "krishnanefx";
@@ -60056,6 +60242,12 @@
     repo = "obsidian-take-the-floor";
     version = "0.7.1";
     hash = "sha256-TxTni7lqJdWTv0K33NbGhUR06Cw7gL6vrkg8JBh7fsE=";
+  };
+  talk-to-vault = {
+    owner = "robertttbs";
+    repo = "talk-to-vault";
+    version = "0.1.1";
+    hash = "sha256-oJtxfvHFNohA6OEL5UaQzsbdq8I8KQ/OwxYelsaoKbM=";
   };
   talking-cards = {
     owner = "joshthebirdy";
@@ -60318,8 +60510,8 @@
   task-list-kanban = {
     owner = "erikars";
     repo = "task-list-kanban";
-    version = "2.33.2";
-    hash = "sha256-zrL8/0rngqwhfTbcBxKUuppDaEGoxEWrEoi4fratP80=";
+    version = "2.36.0";
+    hash = "sha256-yaYnH3kkrdUpHfm1Su2ENa0TNFq5033jH/LMS1oF9jw=";
   };
   task-manage = {
     owner = "heart-freely";
@@ -60873,6 +61065,12 @@
     version = "1.6.0";
     hash = "sha256-2SlllhTxCYBfvdCTGgV5nNstS+kJl7o1/XK775RaG8c=";
   };
+  tategaki-writer = {
+    owner = "kono0120";
+    repo = "tategaki-writer";
+    version = "1.0.4";
+    hash = "sha256-qqGxz9HmaF11WXthjbSjBVabnbgfzk7IXjCf3USI+tg=";
+  };
   tau = {
     owner = "easyontheice";
     repo = "tau";
@@ -60888,8 +61086,8 @@
   taxonomy-constellation = {
     owner = "asstrole";
     repo = "obsidian-taxonomy-constellation";
-    version = "1.1.0";
-    hash = "sha256-lhwewZJ+pxsLYP8swGryqX8fvtuAkVTlFkhBC9q1Pnk=";
+    version = "1.3.1";
+    hash = "sha256-O2Jk/Md3eYAR8i8NGRbKcExkJeRB2IjzSaYCN9mWWko=";
   };
   taxonomy-notetaker = {
     owner = "asstrole";
@@ -60900,8 +61098,8 @@
   taxonomy-pdf-triage = {
     owner = "asstrole";
     repo = "obsidian-taxonomy-triage";
-    version = "1.12.0";
-    hash = "sha256-G9XYGBpP73KWphFFD9LNjYTi7HaP80Si53Wef9RlnP8=";
+    version = "1.18.2";
+    hash = "sha256-nIxOMBu8rmrcIKpLI2Xcc7gCkn9eOo3B3jOlkwnCGWc=";
   };
   tbdl-lucide-icons = {
     owner = "ledokter";
@@ -61081,8 +61279,8 @@
   temperans-habits = {
     owner = "adg0";
     repo = "temperans";
-    version = "0.1.5";
-    hash = "sha256-b/64jyb7BgNIHRrGQ4lMGVoP5GpLF19959wzSB2oSqM=";
+    version = "0.1.6";
+    hash = "sha256-jVybqbkFDmh0022pM3Pk0v7FAJ3MR13q3J8Ac+G9Wsc=";
   };
   template-by-note-name = {
     owner = "jacoblearned";
@@ -61162,12 +61360,6 @@
     version = "0.1.14";
     hash = "sha256-q0O4evJbcdKuspLPfF++t71gA2wbZTD7CuWyYzrjrH4=";
   };
-  tend = {
-    owner = "staringiht";
-    repo = "opentrend";
-    version = "0.6.13";
-    hash = "sha256-cZBxTiZu3JxUEHyjuguPQkl1HZfNpTLV4y7TbX3QjcY=";
-  };
   tengwar = {
     owner = "mikevetkin";
     repo = "obsidian-tengwar";
@@ -61237,8 +61429,8 @@
   terminus = {
     owner = "notenerdofficial";
     repo = "terminus";
-    version = "1.0.64";
-    hash = "sha256-JhEFUnqkUUeNZHFSXO5zRo08ZBg/q0uHk4lMNEQShHE=";
+    version = "1.0.65";
+    hash = "sha256-kwgCGpdjVvYR2YMpqggshzM7EK54iRW80C6pUsfh8rc=";
   };
   termsidian = {
     owner = "inusui";
@@ -61414,6 +61606,12 @@
     version = "0.15.4";
     hash = "sha256-NqtYK7nLFvVUeaYQybfaoq6BtwoKz0KX8so8aGKY0XI=";
   };
+  text-replacer = {
+    owner = "wapply";
+    repo = "obsidian-text-replacer";
+    version = "1.0.2";
+    hash = "sha256-F2W6SI5UrVtaYemSGmUtseVLBdon9uBwUwVVHz48U0A=";
+  };
   text-to-map = {
     owner = "matthew-pot";
     repo = "text-to-map";
@@ -61513,8 +61711,8 @@
   tgsync = {
     owner = "f0x1en";
     repo = "tgsync";
-    version = "0.3.26";
-    hash = "sha256-MVIisXi1RBPyDtSiatj1Gqmg40TwSpOqkAX+n/OK5ZE=";
+    version = "0.3.29";
+    hash = "sha256-vQ6wdiq40poiZm/b5xYH8KptMXj2YXVuuRF5qYZK7Y8=";
   };
   thai-bracket-remap = {
     owner = "khunpoom";
@@ -61623,6 +61821,12 @@
     repo = "theme-school";
     version = "0.2.1";
     hash = "sha256-mNxC/H2cflnpkFVtO7L+Y08czthePE5m4/Wb0/A3hG8=";
+  };
+  theme-studio = {
+    owner = "zacry8";
+    repo = "obsidian-theme-studio";
+    version = "1.0.5";
+    hash = "sha256-/FValZnVkmRiaZwldNgzNC/ZIvnWe8cIAudQ7WUOdEY=";
   };
   theme-view-studio = {
     owner = "yanqingwang";
@@ -61759,8 +61963,8 @@
   thoughtnote-canvas = {
     owner = "shaojiuli";
     repo = "thoughtnote-canvas";
-    version = "1.0.4";
-    hash = "sha256-Y69HAc5KMJ6sG8PprEdvMfBBXSqbYaIHkzRDT5TXGmI=";
+    version = "1.0.5";
+    hash = "sha256-fQ/izp5zCiB74aT/BTzrPaNwGSpmnum6HdydDMVFH+c=";
   };
   thoughtspace = {
     owner = "yuguangli-lab";
@@ -61897,8 +62101,8 @@
   tideline = {
     owner = "qua-drant";
     repo = "Tideline";
-    version = "1.1.0";
-    hash = "sha256-AKEgDN9cUNbinm+VdRgKtibZE15wip5Kl2t0APrL+0w=";
+    version = "1.1.1";
+    hash = "sha256-rUHhFTfB4HsRwy8jW4WT+UXxtn9CvUsCSIdrx1vIvlA=";
   };
   tidelog = {
     owner = "enhen3";
@@ -62515,14 +62719,14 @@
   todays-home = {
     owner = "taigakoizumi";
     repo = "todays-home";
-    version = "1.2.0";
-    hash = "sha256-/0kF6rK6yUcQDUNfuBj4F3gcKBcNKT6wr7G/M26t4LI=";
+    version = "1.3.0";
+    hash = "sha256-REc9ggldNhXyG32HXdEPlN6PhaSbWFHB2wneiVimVHQ=";
   };
   todo = {
     owner = "zhuzhige123";
     repo = "obsidian-todo";
-    version = "1.2.2";
-    hash = "sha256-2CZqJeYTvCyTPRKFxOZnwt3p4xuxp8xxU4JWVLmPA14=";
+    version = "1.2.4";
+    hash = "sha256-HOTK6Pz8b/yBOBYvmR9AqR96wvbO2eq8Zt3x7yqQp4U=";
   };
   todo-calendar = {
     owner = "itzqingyu";
@@ -62713,8 +62917,8 @@
   todoseq = {
     owner = "scross01";
     repo = "obsidian-todoseq";
-    version = "0.23.2";
-    hash = "sha256-Dz1ILeL371o8ZRWblG1Y2ES4NjExbpfrbL4aZ5aBTgc=";
+    version = "0.24.0";
+    hash = "sha256-TycXh2XMNqOn8AV8s+4HsQF/7txrtSkea5rrCqI8Yog=";
   };
   todotxt = {
     owner = "mvgrimes";
@@ -62821,8 +63025,8 @@
   tome-connector = {
     owner = "tome-vtt";
     repo = "tome-connector";
-    version = "1.7.0";
-    hash = "sha256-ESvSjXJ8UkSRBkfNEXzLMkhlnRcXmaQ98uk6N5KTRq4=";
+    version = "1.7.1";
+    hash = "sha256-dUl9oeucNv22t3wo4E+LO/Yx3fCQ2WHkjf9jfE6o0JA=";
   };
   tome-reader = {
     owner = "katrinasenpai";
@@ -63955,8 +64159,8 @@
   tyto = {
     owner = "iparips";
     repo = "obsidian-tyto";
-    version = "0.9.0";
-    hash = "sha256-O5rRYhjPbvxPzuXzA0lnTN94N9utLK6dV8ek7ydaLPI=";
+    version = "0.10.0";
+    hash = "sha256-rL8YAbZgXuDqjh4LGzbjXIPtYrhKoZKhOOhWkFyKF6U=";
   };
   uct-notebook-sync = {
     owner = "unchartedterritory5995-cyber";
@@ -64069,8 +64273,8 @@
   unagent = {
     owner = "uncore-gh";
     repo = "UNagent";
-    version = "1.4.0";
-    hash = "sha256-yLQh7esm9euE5jfsO8bKOB/h58VlbIA0d95DM8Rnjn8=";
+    version = "2.0.0";
+    hash = "sha256-mmmwjFUNfMXk7oBBDTpOqMD9/LfXYzZWe7xeoM/dgIw=";
   };
   unbox = {
     owner = "th3r-dev";
@@ -64141,8 +64345,8 @@
   unearthed-app = {
     owner = "unearthed-app";
     repo = "unearthed-obsidian";
-    version = "1.6.3";
-    hash = "sha256-y/q6JWQm32pfQz4tQF3pHQ3TSLK0WrutzIgn8lzhaew=";
+    version = "1.6.4";
+    hash = "sha256-aTG7M1VxCOym9yr+9gI0NV/lddLQe8ZX/laQsV+bcKY=";
   };
   unfilled-stats-highlighter = {
     owner = "White7292";
@@ -64363,8 +64567,8 @@
   unmemos = {
     owner = "uncore-gh";
     repo = "UNmemos";
-    version = "1.0.25";
-    hash = "sha256-jj6aQNXIZieg6aCdcFR0N7hqnJrOqIb/gUEjAPrsE2k=";
+    version = "1.0.26";
+    hash = "sha256-eD5LYHtQGbOJJdpF1rvzCve3/e0V3vCLmKlkVWAERm8=";
   };
   unofficial-fabric-integration = {
     owner = "chasebank87";
@@ -64405,8 +64609,8 @@
   unreader = {
     owner = "uncore-gh";
     repo = "UNreader";
-    version = "1.0.13";
-    hash = "sha256-2FrMm1rL7wOTUsUFHk8Plxnk5w0bGqTl9dbSU9w6KgQ=";
+    version = "1.0.14";
+    hash = "sha256-B1yeTgahgO+0+rA9w8Iy3lEQzjj3v2CapbAfhSzamSQ=";
   };
   unresolved-link-helper = {
     owner = "miao-aa";
@@ -64939,8 +65143,8 @@
   vault-crews = {
     owner = "johannes-kaindl";
     repo = "vault-crews";
-    version = "0.37.1";
-    hash = "sha256-q1VVE8wpsj3icLgQov1WxYdBPX9SVOBiHljVUZoQQCA=";
+    version = "0.37.2";
+    hash = "sha256-KohZ0+z58x55MY5bMTbj5jV84RiChZHQJODn99Iyhc0=";
   };
   vault-crm = {
     owner = "abdulkader-safi";
@@ -65053,8 +65257,8 @@
   vault-fleet-sync = {
     owner = "asstrole";
     repo = "obsidian-vault-fleet-sync";
-    version = "1.0.1";
-    hash = "sha256-vyV0YSgFhNPdJD9Qblz5cJd3b2lhGJmN1rxjqdaOetg=";
+    version = "1.0.2";
+    hash = "sha256-iz0NUS3Gbbujxro333oh1htVVVLGDxmpcdrBIeR/wxc=";
   };
   vault-force-sync = {
     owner = "yanqingwang";
@@ -65116,6 +65320,12 @@
     version = "1.0.2";
     hash = "sha256-vf9yntjjN5n5oVjk+SqZLwd3vCxn32bLa7bpaRQpxbU=";
   };
+  vault-html-browser = {
+    owner = "dnarts";
+    repo = "vault-html-browser";
+    version = "1.7.0";
+    hash = "sha256-++HmRbxIDT0QL35+BbSChmTDnLEv7RNHdmuiW5fiu40=";
+  };
   vault-html-preview = {
     owner = "serena-sheng";
     repo = "obsidian-html-preview";
@@ -65161,8 +65371,8 @@
   vault-librarian = {
     owner = "pubcyberry";
     repo = "obsidian-vault-librarian";
-    version = "2.24.0";
-    hash = "sha256-wQglA8cPrxkb2N0t0yc41IhB+JxDXBGKZSpgAxih+ZY=";
+    version = "2.25.0";
+    hash = "sha256-j4u+PzPlBNuhjXqtLi8oCN6LvFkdQGY/qThodytJB3Q=";
   };
   vault-link-check = {
     owner = "tomayachi";
@@ -65377,8 +65587,8 @@
   vault-retrieval = {
     owner = "johannes-kaindl";
     repo = "vault-rag";
-    version = "0.59.1";
-    hash = "sha256-nFJJb1Ws4R+GDFMKKyr+2eF83ZPansOhhWLAmfwHA5c=";
+    version = "0.59.2";
+    hash = "sha256-VZ0wKr33wToBe8v/RyCLl+EsPY3NGf/jAyos/2SEGFc=";
   };
   vault-review = {
     owner = "SashaKryzh";
@@ -65701,8 +65911,8 @@
   vaultcraft = {
     owner = "mikolajsapek";
     repo = "obsidian-vaultcraft";
-    version = "0.1.5";
-    hash = "sha256-bEbO7XbfqCjz3J5qAnZrlBaGbCISI/aBkXKMN6bhpfs=";
+    version = "0.1.6";
+    hash = "sha256-5z9/D8UhfYduqHbzD8D2wVdzW3G5RqPtEuJ7OIuOMFg=";
   };
   vaultcrypt = {
     owner = "romejoe";
@@ -65923,32 +66133,32 @@
   verbex = {
     owner = "everydaymind";
     repo = "obsidian-verbex";
-    version = "0.7.0";
-    hash = "sha256-fSX5JoUw4na6pQnBiowxs6rz1Usx0gP9JL5mZB60634=";
+    version = "0.9.0";
+    hash = "sha256-ZCQR+o5HC5CFlHubIp+CLGEQ0VPwtV2vAiJ60WhHHLU=";
   };
   verbex-dataview-bridge = {
     owner = "everydaymind";
     repo = "obsidian-verbex-dataview-bridge";
-    version = "0.2.0";
-    hash = "sha256-V2NPTOmoVan6+vyJ6TVNSQ1GoqTyiceDoxZBXDHro2Y=";
+    version = "0.2.1";
+    hash = "sha256-cv2lJb/tpozORgQCoq4fe3AvFx0C4eZdyjQOhHeMtzA=";
   };
   verbex-meta-bind-bridge = {
     owner = "everydaymind";
     repo = "obsidian-verbex-meta-bind-bridge";
-    version = "0.2.0";
-    hash = "sha256-gnyOjbjW8hbROYJ5DOMXsv8JIPBTMwuECvfApwwqz6g=";
+    version = "0.2.1";
+    hash = "sha256-6bkx0FziFOsD28zURVVOCKfsza2t9zAhYCjHDf3Cdvs=";
   };
   verbex-tasks-bridge = {
     owner = "everydaymind";
     repo = "obsidian-verbex-tasks-bridge";
-    version = "0.1.0";
-    hash = "sha256-w6UNy5WatCDvYANGsGitpq2rJFVACusckV6paf5Tr3o=";
+    version = "0.1.1";
+    hash = "sha256-76jLrIdYHmYSsOUDfUCVAgx1YdMDMGiFPjI8ZUo/Db0=";
   };
   verbex-templater-bridge = {
     owner = "everydaymind";
     repo = "obsidian-verbex-templater-bridge";
-    version = "0.1.0";
-    hash = "sha256-bAUhVZLbFKpD8IRhYvsTcPbWNlczkZ3IaJj8mFGhdXA=";
+    version = "0.1.1";
+    hash = "sha256-ZVgSlMBMCVD5oKWSrhSvpnChLOa1wQRDiUxdcyOE4FY=";
   };
   verovio-music-renderer = {
     owner = "kpaede";
@@ -65997,6 +66207,12 @@
     repo = "obsidian-version-buttons";
     version = "1.0.0";
     hash = "sha256-IJ3ludWtRszSB4YxxwyEc7V7L852CReia/jWIacynQQ=";
+  };
+  version-review = {
+    owner = "majuna-lab";
+    repo = "version-review";
+    version = "0.1.3";
+    hash = "sha256-dCoFv5hAiGoDYtdb6L4eEYGXajl0DRkvLMNz3Yrf9H4=";
   };
   version-view = {
     owner = "maoqingwei";
@@ -66139,8 +66355,8 @@
   video-note-studio = {
     owner = "flowersea111222";
     repo = "obsidian-video-note-studio";
-    version = "1.9.23";
-    hash = "sha256-Ktj+wnb8SE3d8CKwvkb4Ag1ZDAYWjGefxpU1U7qs7YE=";
+    version = "1.10.5";
+    hash = "sha256-/CGt8bFt0nxJo7I43bJ4UdkfYIMSvsbnTxO9QHuRnb0=";
   };
   video-notes = {
     owner = "rekby";
@@ -66157,8 +66373,8 @@
   video-shrinker = {
     owner = "jackskip22";
     repo = "shrinker.video";
-    version = "1.3.0";
-    hash = "sha256-q/RQnwZjxeuAP+K5+ySvNbdJmUMpVoFGIOtLmPekmUw=";
+    version = "1.3.1";
+    hash = "sha256-zATWaxzVKy1FgxDkfAlMgs9h0GEY2jsFvDaz2vg2SYc=";
   };
   video-summary = {
     owner = "rexxall";
@@ -66223,8 +66439,8 @@
   viewgram = {
     owner = "devguyrash";
     repo = "viewgram";
-    version = "0.1.8";
-    hash = "sha256-GGQnrTSr6PuIVrjFUUnTpZ6HpEnGdQUaMp1J+9ndqyU=";
+    version = "0.1.9";
+    hash = "sha256-W03bmS7RrvX2FhRcOyBCN4u9jnOwhGV+OzU6m5Tmeg8=";
   };
   vikalp = {
     owner = "triptu";
@@ -66493,8 +66709,8 @@
   vision-journal = {
     owner = "dansodumb";
     repo = "vision-obsidian";
-    version = "1.1.1";
-    hash = "sha256-sgfuzj1vXKRGJInv0HEVwPm7v+xHaZ/zIKlf4nPW/Bs=";
+    version = "1.1.2";
+    hash = "sha256-POqTigZubBjVn2+K1DpWkN+nCRCQcDJ22FQDLFmTwNc=";
   };
   vision-paste = {
     owner = "xiao-la";
@@ -66583,8 +66799,8 @@
   visual-math-editor = {
     owner = "oranipost";
     repo = "visual-math-editor";
-    version = "1.1.3";
-    hash = "sha256-S1k3StJSgaQ9m4ZJs1QQwFRa7KlQSYBzx10XDGLe2nM=";
+    version = "1.1.4";
+    hash = "sha256-R40u40jgDHTMhYwzrUtLXDG8RUNLLIJfLG60jyw40BI=";
   };
   visual-notes = {
     owner = "dandersondev";
@@ -66901,8 +67117,8 @@
   vps-publish = {
     owner = "jorouquette";
     repo = "vps-publish";
-    version = "6.28.7";
-    hash = "sha256-YVDDXsJt16mUvvc+4bDwLZdDXZRZt8SoHBl88tQFvP4=";
+    version = "6.29.0";
+    hash = "sha256-/HCobhH9UvY6n5gi8VlkR2pCr5ZEM8w0HhJ2S48DBu8=";
   };
   vscode-editor = {
     owner = "sunxvming";
@@ -66985,8 +67201,8 @@
   wallabag-sync = {
     owner = "agentoprimus";
     repo = "obsidian-wallabag-sync";
-    version = "0.4.4";
-    hash = "sha256-cgykdyR09caEJFWqO/Wqe0ma0bO2mgdsq79uKRiL0U4=";
+    version = "0.5.0";
+    hash = "sha256-e4OYPRE8Jfj5HEZkP06oeHBcJ8xWxyEJVvaJ6AzH91A=";
   };
   wallet-blockies = {
     owner = "geeknees";
@@ -67189,8 +67405,8 @@
   wb-web-clipper = {
     owner = "awanfen-sh";
     repo = "wb-web-clipper";
-    version = "1.0.13";
-    hash = "sha256-T6aKBTjA8AvKEgCCqNccw2IFGLRcRvdwq6mS4xWh+hw=";
+    version = "1.0.15";
+    hash = "sha256-fJbR0p7eqzS8TemWnKsBlmlhLw8PBIPwmMnbFxHeKNE=";
   };
   wcc-base-views = {
     owner = "wcchristian";
@@ -67237,8 +67453,8 @@
   weave-epub-reader = {
     owner = "zhuzhige123";
     repo = "obsidian-weave-reader";
-    version = "1.2.6";
-    hash = "sha256-kSV+SSzPjoZpMtUbgWwNXpMT6ubUvo631GY6c7KqLQc=";
+    version = "1.2.7";
+    hash = "sha256-M2ghKKLyRaTyF4Gptt1WFtQ3/T+NpFj1w0aCTqzjatA=";
   };
   weave-exam = {
     owner = "zhuzhige123";
@@ -67309,8 +67525,8 @@
   webdav-explorer = {
     owner = "sunmagicshow";
     repo = "obsidian-webdav";
-    version = "1.0.7";
-    hash = "sha256-u1Ia0Wx0jpdIsFf9rTfGtpRj4cIhHgvuUOZMjtOFxv8=";
+    version = "1.0.8";
+    hash = "sha256-1jOqZs1+tR1DEnBUheG9nyISaxXMW8/m2HHOY7IPL7c=";
   };
   webdav-file-explorer = {
     owner = "red0orange";
@@ -67891,8 +68107,8 @@
   wiki-paste = {
     owner = "hawaka6667-dev";
     repo = "obsidian-wiki-paste";
-    version = "0.2.31";
-    hash = "sha256-Y4iKDOptVrDuXZJE9C6z0hIAGoQE5mh74FIrQsNDUjE=";
+    version = "0.2.35";
+    hash = "sha256-Ly3/+XsG9BSRCdmcDuLHZP8r0BN4ejMcenj9ghDVzgg=";
   };
   wiki-summary-normalised = {
     owner = "pflanzmann";
@@ -67963,8 +68179,8 @@
   wikipanel = {
     owner = "atelier-recherche";
     repo = "obsipedia";
-    version = "1.0.3";
-    hash = "sha256-RRMMQCWPmvtf4+ewxEQgLpgr3h/2T7KOQ8Xx105X1ks=";
+    version = "1.0.4";
+    hash = "sha256-tm17+RNzRmIb2zCtlzalfDJgKFrxjCA5mi5cQksJRpI=";
   };
   wikipedia-importer = {
     owner = "aedraaelynn";
@@ -68503,8 +68719,8 @@
   workspace-plus-plus = {
     owner = "s1m4ne";
     repo = "obsidian-workspace-plus";
-    version = "0.12.0";
-    hash = "sha256-SkRZBc0K5esqIOlWcsu8ZN5b40UXNd8o99X7E/dguhQ=";
+    version = "0.12.1";
+    hash = "sha256-OxJqFU6md3W3KUZv45tO3WxgPyxxnyix2V7sKtZyi48=";
   };
   workspace-preset-kit = {
     owner = "monica-kk";
@@ -68695,8 +68911,8 @@
   writing-den = {
     owner = "erankatz2020";
     repo = "writers-den";
-    version = "0.9.0";
-    hash = "sha256-sBySfeauyDPQr+1e/HzShnSChBGnLbyR00SHBJnc8g4=";
+    version = "0.9.4";
+    hash = "sha256-f5glgt/OE1+sRm9bJxiJtpe/1RszkBqGfjQ9YtMo49U=";
   };
   writing-goals = {
     owner = "lynchjames";
@@ -68913,6 +69129,12 @@
     repo = "xiaoji";
     version = "0.16.5";
     hash = "sha256-KiiGl1xn0xZ0yCwJmLJfbHHHRKlezujp2IUSA5patpo=";
+  };
+  xiaozhitiao = {
+    owner = "yuanfoudev";
+    repo = "obsidian-xiaozhitiao";
+    version = "0.5.7";
+    hash = "sha256-TbsMZsZRFpJFIccIL/tyxNFpfj5KXzNgLqCTk788gqs=";
   };
   xibao-image-flow-gallery = {
     owner = "iris-lover";
@@ -69271,8 +69493,8 @@
   yet-another-memos-sync = {
     owner = "exusiaiwei";
     repo = "yet-another-memos-sync";
-    version = "1.8.1";
-    hash = "sha256-wUvM3S44g7rbwW1STygAPtEykRz5WpzilZAcGZ8iSR0=";
+    version = "2.0.0";
+    hash = "sha256-+G06bd510n8Dp0LwJ9Fh3AfIQ/lG4ep9kS/Xkiogl5c=";
   };
   yggdrasil-fixed-tree-view = {
     owner = "ahrns1";
@@ -69283,8 +69505,8 @@
   yh-inklight = {
     owner = "rezonegame";
     repo = "yh-inklight";
-    version = "0.23.9";
-    hash = "sha256-UKKKTBuiwNKGIYoH9pMGkD+kV5iupvQlrGIIYI735hM=";
+    version = "0.24.11";
+    hash = "sha256-VMaiuuW00yveqpHKsEndSiUeJ4j+nwoHF9Qj7vpRXzA=";
   };
   yh-mp-preview = {
     owner = "rezonegame";
@@ -69307,8 +69529,8 @@
   yijing-oracle = {
     owner = "johannes-kaindl";
     repo = "yijing-oracle";
-    version = "0.25.1";
-    hash = "sha256-HiO2wk+jBEvYVbrtcq7XKS/18+RqvOOJwmvfZY0rbzY=";
+    version = "0.25.2";
+    hash = "sha256-DxYCyRd9k/ZlzMTEICWvm8yxO2X9BJwM/CwjBDCyMvI=";
   };
   yinyue-inklex = {
     owner = "onecat-77";
@@ -69349,8 +69571,8 @@
   yoofloe = {
     owner = "yoofloe";
     repo = "yoofloe-obsidian";
-    version = "0.9.38";
-    hash = "sha256-aV1gFIyi/o0OjUrdcmEIzsjfdNL+t2oEehBgmfwfqqQ=";
+    version = "0.9.49";
+    hash = "sha256-LeobTf5NGPTzEKww3aOp2iaeciidbbutTwmtUlsqU6Y=";
   };
   yori-dashboard = {
     owner = "yorigo77";
@@ -69403,8 +69625,8 @@
   youtnote = {
     owner = "khaldevmedia";
     repo = "obsidian-youtnote";
-    version = "2.0.0";
-    hash = "sha256-YfxOIjKI+pRRMTMNY4pzvZbUrDmYuDtOBJ/GnrWIxus=";
+    version = "2.1.0";
+    hash = "sha256-HaRXS+6w2DTFoI8wQ0gFUY+f9AasidWjk2RQTUKCff4=";
   };
   youtrack-fetcher = {
     owner = "forketyfork";
@@ -69691,8 +69913,8 @@
   z-exporter = {
     owner = "eugenezimin";
     repo = "z-exporter";
-    version = "2.1.0";
-    hash = "sha256-qFG3Qs/I/EW4Kr1mnP1uh7N3eDoUfBvWJoCNIBe1DHE=";
+    version = "2.2.0";
+    hash = "sha256-reQcrDKFH1H+B4LP7te5jQAu+P1UVKkNXATS8dPVlxs=";
   };
   z-machine-player = {
     owner = "nateprojects";
@@ -70177,8 +70399,8 @@
   zyx-plot = {
     owner = "kapilsharma";
     repo = "ZyxPlot";
-    version = "1.8.5";
-    hash = "sha256-8DWnDH4f8d2ELCS0ucTr/s74bCl+Xu0nJOsTa1q1IQ8=";
+    version = "1.8.6";
+    hash = "sha256-/yyLWNy+gYjCwZehwAGLIZzMR6cgDTehVVxleBpjIqk=";
   };
   zyxdraw = {
     owner = "kapilsharma";
